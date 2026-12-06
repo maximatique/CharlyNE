@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "release_version": "1.5.0",
+  "timezone": "Europe/Paris",
+  "sources": [
+    {"id": "LIVE-AGENDA", "state": "active", "topic": "agenda", "origin": "first_party", "url": "https://www.unenouvelleenergie.fr/agenda/"},
+    {"id": "LIVE-ACTUALITES", "state": "active", "topic": "actualites", "origin": "first_party", "url": "https://www.unenouvelleenergie.fr/actualites/"},
+    {"id": "LIVE-MEDIAS", "state": "active", "topic": "medias", "origin": "first_party", "url": "https://www.unenouvelleenergie.fr/actualites/dans-les-medias/"},
+    {"id": "LIVE-AGENDA-JSON", "state": "standby", "topic": "agenda", "origin": "first_party", "url": "https://www.unenouvelleenergie.fr/agenda.json"},
+    {"id": "LIVE-AGENDA-ICS", "state": "standby", "topic": "agenda", "origin": "first_party", "url": "https://www.unenouvelleenergie.fr/agenda.ics"},
+    {"id": "LIVE-ADHERENTS", "state": "standby", "topic": "adherents", "origin": "first_party", "url": "https://www.unenouvelleenergie.fr/donnees/adherents.json"},
+    {"id": "LIVE-ADHERENTS-HISTORIQUE", "state": "standby", "topic": "adherents", "origin": "first_party", "url": "https://www.unenouvelleenergie.fr/donnees/adherents/historique.json"}
+  ]
+}

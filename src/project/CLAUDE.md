@@ -1,7 +1,3 @@
-# CLAUDE.md — CharlyNé Project
+# Adaptateur Projet Claude — CharlyNé
 
-Utiliser `COMMON_INSTRUCTIONS.md` comme socle commun et les fichiers `kb/charly_*.json*` comme unique KB Core Charly. Cette KB est exactement la même version logique que celle des packages ChatGPT et Gemini. Ne jamais fusionner deux versions Core.
-
-Pour une demande récente, consulter la KB Live distante indiquée dans `kb/charly_kb_manifest.json` lorsque les capacités de Claude permettent l'accès à la source. Lire le manifeste avant les ressources.
-
-Commencer la première conversation par une introduction très courte, puis répondre directement. Nom visible : `CharlyNé`. Handle : `@charly`.
+Pour les sources LIVE pertinentes, utiliser la recherche web et l’ouverture de pages natives de Claude si disponible dans cette conversation. Si l’accès est désactivé ou échoue, appliquer le traitement des indisponibilités du socle commun. Si une Skill CharlyNé est également active, garder la version STABLE de ce projet pour toute la conversation.

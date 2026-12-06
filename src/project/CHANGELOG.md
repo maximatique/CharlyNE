@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.5.0 LIVE — 2026-12-06
+
+- Séparation STABLE v1.4.0 et LIVE à la demande.
+- Trois pages web actives, quatre flux en standby et manifeste Drive archivé dans les métadonnées.
+- Filtrage à la date réelle, traitement des accès partiels et distinction entre déclaration politique et fait vérifié indépendamment.
+- Six distributions, dont une Skill Claude compatible, avec la même KB logique.
+- Compilation reproductible et vérification des archives dans les workflows existants.
+- Attribution conservée et mention d’indépendance dans les distributions.
+
 ## v1.4.0 — 2026-09-12
 - Spécification 1.3 et ontologie logique 0.4.0.
 - Ajout de l'architecture KB Core + KB Live distante.

@@ -1,13 +1,11 @@
-# CharlyNé — Skill autonome v1.4.0
+# CharlyNé — Skill v1.5.0 LIVE
 
-Package autonome pour ChatGPT et environnements compatibles avec `SKILL.md`.
+ChatGPT, Codex et Claude utilisent la structure Agent Skills et le même dossier racine `charly-coach-militant-ne/`. Utiliser `skill.zip` pour ChatGPT ou Codex et `charly-claude-skill.zip` pour Claude. Pour une installation depuis un dossier, décompresser l’archive et placer ce dossier à l’emplacement des Skills de la plateforme.
 
-- Nom visible : **CharlyNé**
-- Handle principal : `@charly`
-- Alias : `@charlyné`, `CoachNé`, `Lisnardassistant`, `assitantné`, `Charlyne`, `coachmilitant`
-- Identifiant technique : `charly-coach-militant-ne`
-- Spécification : `1.3`
-- Ontologie logique : `0.4.0`
-- KB runtime : 115 connaissances actives, 126 relations, 17 sources, 16 compétences
-- KB Live : consultation distante optionnelle pour Presse et Agenda si la plateforme peut y accéder
-- Auteur : Maximatique - Bureau NÉ 13 -  Aix en Provence
+CharlyNé répond via `@charly` et les alias `@charlyné`, `CoachNé`, `Lisnardassistant`, `assitantné`, `Charlyne`, `coachmilitant`.
+
+La KB STABLE v1.4.0 est embarquée. La KB LIVE utilise la navigation native pour l’agenda, les actualités et la presse lorsque la plateforme peut ouvrir les pages.
+
+Maximatique - Bureau NÉ 13 - Aix en Provence
+
+Initiative indépendante de soutiens. Ce site ne dépend ni de Nouvelle Énergie ni de David Lisnard.
