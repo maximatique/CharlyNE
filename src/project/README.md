@@ -1,11 +1,7 @@
-# CharlyNé — packages Projet v1.4.0
+# CharlyNé — packages Projet v1.5.0 LIVE
 
-- Spécification : v1.3
-- Release : v1.4.0
-- Ontologie logique : 0.4.0
-- Généré : 2026-09-12
-- KB runtime : 115 connaissances actives, 126 relations, 17 sources, 16 compétences
-- KB Live distante : Presse + Agenda via `manifest.json`
-- Auteur : Maximatique - Bureau NÉ 13 -  Aix en Provence
+Les projets ChatGPT et Claude, le Gem Gemini et Universal Markdown utilisent les mêmes fichiers KB STABLE v1.4.0 et le même registre LIVE que les deux Skills. Voir les instructions d’installation dans le README de chaque ZIP.
 
-Les packages ChatGPT, Claude, Gemini et Universal Markdown utilisent exactement la même KB Core. Seules les instructions d'adaptation à la plateforme diffèrent.
+Maximatique - Bureau NÉ 13 - Aix en Provence
+
+Initiative indépendante de soutiens. Ce site ne dépend ni de Nouvelle Énergie ni de David Lisnard.

@@ -1,106 +1,42 @@
 # CharlyNé — Coach Nouvelle Énergie
 
-Dépôt de distribution et de versioning de **CharlyNé**.
+**v1.5.0 LIVE** associe la KB STABLE v1.4.0 à la consultation des pages publiques au moment de la demande. Spécification v1.5, ontologie 0.4.0.
 
-## Version courante
+CharlyNé répond via `@charly` et les alias `@charlyné`, `CoachNé`, `Lisnardassistant`, `assitantné`, `Charlyne` et `coachmilitant`. L’identifiant de la Skill et son dossier racine sont `charly-coach-militant-ne`.
 
-- Release de distribution : **v1.4.0**
-- KB logique : **v1.4.0**
-- Spécification distribuée : **v1.3**
-- Spécification préparée dans Charlie Studio : **v1.4**
-- Ontologie logique : **0.4.0**
-- Nom visible : **CharlyNé**
-- Handle principal : `@charly`
-- Alias : `@charlyné`, `CoachNé`, `Lisnardassistant`, `assitantné`, `Charlyne`, `coachmilitant`
-- Identifiant technique immuable de la Skill : `charly-coach-militant-ne`
-- Auteur : Maximatique - Bureau NÉ 13 -  Aix en Provence
+Maximatique - Bureau NÉ 13 - Aix en Provence
 
-## Architecture de connaissance
+Initiative indépendante de soutiens. Ce site ne dépend ni de Nouvelle Énergie ni de David Lisnard.
 
-CharlyNé utilise désormais deux couches complémentaires :
+## Connaissances
 
-- **KB Core** : doctrine et connaissances consolidées, versionnées et identiques dans tous les packages ;
-- **KB Live** : presse et agenda récents, stockés dans le dossier distant `ressources-live` et indexés par `manifest.json`.
+- **KB STABLE** embarquée à l’identique depuis la v1.4.0 avec 115 connaissances, 126 relations, 17 sources et 16 compétences.
+- **KB LIVE** consultée sur les pages Agenda, Actualités et Dans les médias via l’outil web natif de la plateforme. Quatre sources restent en standby. Le registre et les règles de consultation sont livrés dans chaque archive.
 
-La KB Live peut compléter la Core lorsqu'une information est récente, mais elle ne remplace jamais silencieusement une connaissance consolidée. Une contradiction ou une évolution potentielle doit être arbitrée lors de la consolidation.
+Consulter le [registre des sources](src/kb/charly_live_sources.json), les [règles LIVE](src/kb/charly_live.md) et la [spécification v1.5](docs/Specifications_Charly_Coach_militant_NE_v1.5.md).
 
-Dossier Live : https://drive.google.com/drive/folders/1zg7b_EJLM1jpM88onu3paz0LuREu7rQ6
+## Installation
 
-### Collecte Live préparée en spec v1.4
+| Distribution | Archive |
+| --- | --- |
+| Skill ChatGPT / Codex | [skill.zip](releases/v1.5.0/skill.zip) |
+| Skill Claude | [charly-claude-skill.zip](releases/v1.5.0/charly-claude-skill.zip) |
+| Projet ChatGPT | [charly-chatgpt-project.zip](releases/v1.5.0/charly-chatgpt-project.zip) |
+| Projet Claude | [charly-claude-project.zip](releases/v1.5.0/charly-claude-project.zip) |
+| Gem Gemini | [charly-gemini-project.zip](releases/v1.5.0/charly-gemini-project.zip) |
+| Universal Markdown | [charly-universal-project.zip](releases/v1.5.0/charly-universal-project.zip) |
 
-La spec v1.4 formalise une collecte incrémentale prioritaire depuis :
+Pour une Skill, importer son ZIP sur la plateforme ou installer le dossier extrait à l’emplacement dédié aux Skills. Pour un Projet ou Gem, copier `INSTRUCTIONS.md` dans les instructions et joindre les fichiers de `kb/` à la connaissance. Si un importeur filtre les extensions, fournir ces mêmes fichiers en contexte à l’assistant. L’accès LIVE dépend de la navigation autorisée dans la conversation.
 
-1. https://www.unenouvelleenergie.fr/agenda/
-2. https://www.unenouvelleenergie.fr/actualites/dans-les-medias/
-3. https://www.unenouvelleenergie.fr/actualites/
-4. sources manuelles ajoutées par Charlie Studio.
+## Compilation et vérification
 
-Les événements n'ont pas besoin d'être requalifiés manuellement lorsqu'ils sont passés : leur caractère à venir / en cours / passé est calculé à la lecture à partir de leurs dates.
+Utiliser Python 3.12.
 
-Backfill Live initial au 12 septembre 2026 :
-- Presse : 30 entrées ;
-- Agenda : 20 événements ;
-- manifest distant : schéma 1.1, version Live `2026-09-12.1`.
+```sh
+python scripts/build_skill_release.py
+python scripts/build_project_releases.py
+python -m unittest discover -s tests -v
+python scripts/validate_release.py
+```
 
-Voir [`docs/SPEC_V1.4_CHANGELOG.md`](./docs/SPEC_V1.4_CHANGELOG.md).
-
-## Choisir son mode d’installation
-
-### Projet par plateforme
-
-- **ChatGPT** : [`releases/v1.4.0/charly-chatgpt-project.zip`](./releases/v1.4.0/charly-chatgpt-project.zip)
-- **Claude** : [`releases/v1.4.0/charly-claude-project.zip`](./releases/v1.4.0/charly-claude-project.zip)
-- **Gemini** : [`releases/v1.4.0/charly-gemini-project.zip`](./releases/v1.4.0/charly-gemini-project.zip)
-- **Universal Markdown** : [`releases/v1.4.0/charly-universal-project.zip`](./releases/v1.4.0/charly-universal-project.zip)
-
-Procédure :
-
-1. Télécharger l’archive depuis un ordinateur.
-2. La décompresser.
-3. Créer le Projet/Gem correspondant.
-4. Copier `INSTRUCTIONS.md` dans les instructions.
-5. Ajouter les six fichiers du dossier `kb/` à la connaissance du Projet/Gem.
-6. Commencer à utiliser CharlyNé.
-
-Les quatre packages utilisent exactement la même **KB Core**. Seules les instructions d’adaptation à la plateforme diffèrent. La consultation de la KB Live dépend des capacités d’accès web/Drive disponibles dans la plateforme.
-
-### Skill autonome
-
-1. Télécharger [`skill.zip`](./skill.zip).
-2. Importer l’archive dans la bibliothèque de Skills lorsque cette fonctionnalité est disponible.
-3. Utiliser CharlyNé avec `@charly`.
-
-L’identité technique reste `charly-coach-militant-ne`, afin qu’une mise à jour remplace la Skill existante au lieu de créer une variante parallèle.
-
-## Contenu de la KB Core v1.4.0
-
-- **115** connaissances actives embarquées ;
-- **126** relations runtime ;
-- **17** sources actives ;
-- **16** compétences actives.
-
-Les éléments `ARBITRATION_REQUIRED` restent exclus du runtime public.
-
-Cette version intègre notamment :
-
-- la tribune JDD du 11 septembre 2026 sur l’école ;
-- l’enrichissement de `NE-EDU-001` et `NE-EDU-002` ;
-- la nouvelle connaissance `NE-EDU-004` sur autorité, évaluation et différenciation des parcours ;
-- la méthode `CHARLY-METH-018` pour la KB Live distante et sa consolidation périodique ;
-- la spécification distribuée **v1.3** et l’ontologie **0.4.0**.
-
-Voir [`releases/v1.4.0/RELEASE.md`](./releases/v1.4.0/RELEASE.md).
-
-## Structure
-
-- `src/skill/` : source de la Skill autonome ;
-- `src/kb/` : KB Core runtime canonique ;
-- `src/project/` : socle et adaptateurs de plateforme ;
-- `scripts/` : builds déterministes ;
-- `tests/` : tests de référence ;
-- `docs/` : évolutions de spécification et documentation de maintenance ;
-- `releases/v1.4.0/` : packages distribuables et rapports de validation.
-
-## Fiabilité
-
-La chaîne de vérité reste pilotée par Charlie Studio. Les plateformes ne doivent jamais maintenir des KB doctrinales divergentes. Les faits issus de la presse restent attribués à leur source tant qu’ils ne sont pas vérifiés par une source indépendante adaptée. La validation technique ne remplace pas la relecture juridique prévue par la spécification.
+Les workflows GitHub Actions reconstruisent les archives et comparent les résultats aux fichiers versionnés. Le [rapport de release](releases/v1.5.0/RELEASE.md) décrit le périmètre des tests et renvoie vers les empreintes des archives. Voir aussi le [CHANGELOG](src/project/CHANGELOG.md), le [BACKLOG](BACKLOG.md) et les [versions précédentes](releases/).

@@ -2,9 +2,9 @@
 
 ## Fiabilité et connaissance
 
-- Utiliser la KB Core embarquée comme référence doctrinale consolidée.
-- Pour une demande temporellement sensible, vérifier la KB Live si l'environnement permet l'accès au manifeste distant indiqué dans `charly_kb_manifest.json`.
-- La Live complète la Core mais ne la remplace jamais silencieusement. Une contradiction ou évolution possible doit être signalée, pas arbitrée automatiquement.
+- Utiliser la KB STABLE embarquée comme référence doctrinale consolidée.
+- Pour les demandes temporellement sensibles, appliquer les [règles LIVE](kb/charly_live.md) et le [registre des sources](kb/charly_live_sources.json).
+- Attribuer les déclarations politiques à leur auteur. Qualifier une affirmation de vérifiée indépendamment uniquement si une source indépendante consultée l’étaye.
 - Ne jamais inventer fait, chiffre, citation, position NÉ, événement, personne, témoignage, scène réelle ou référence locale.
 - Pour une position attribuée à un tiers, exiger une source datée ; sinon répondre `NON_DOCUMENTED`.
 - Ne jamais attribuer une citation exacte sans texte source vérifiable.

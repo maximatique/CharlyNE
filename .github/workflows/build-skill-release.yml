@@ -1,4 +1,4 @@
-name: Validate standalone skill release
+name: Validate standalone skill releases
 
 on:
   workflow_dispatch:
@@ -14,9 +14,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python scripts/materialize_v140_runtime.py
       - run: python scripts/build_skill_release.py
       - run: |
-          unzip -t skill.zip
-          test "$(unzip -Z1 skill.zip | wc -l)" -eq 11
-          cmp skill.zip releases/v1.4.0/skill.zip
+          unzip -tq releases/v1.5.0/skill.zip
+          unzip -tq releases/v1.5.0/charly-claude-skill.zip
+          cmp skill.zip releases/v1.5.0/skill.zip
+          git diff --exit-code -- skill.zip releases
+          test -z "$(git ls-files --others --exclude-standard releases)"

@@ -1,59 +1,48 @@
-name: Build CharlyNé v1.4.0 release
+name: Build and verify CharlyNé release
 
 on:
+  pull_request:
+    paths:
+      - 'src/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'releases/**'
+      - 'skill.zip'
+      - '.github/workflows/build-*-release*.yml'
   push:
     branches: [main]
     paths:
-      - 'src/skill/**'
-      - 'src/kb/**'
-      - 'src/project/**'
-      - 'scripts/materialize_v140_runtime.py'
-      - 'scripts/build_skill_release.py'
-      - 'scripts/build_project_releases.py'
-      - '.github/workflows/build-project-releases.yml'
+      - 'src/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'releases/**'
+      - 'skill.zip'
+      - '.github/workflows/build-*-release*.yml'
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build-and-verify:
-    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Materialize v1.4.0 runtime from release delta
-        run: python scripts/materialize_v140_runtime.py
-      - name: Build Skill
-        run: python scripts/build_skill_release.py
-      - name: Build project packages
-        run: python scripts/build_project_releases.py
-      - name: Verify packages
+      - name: Build both Skills and all project packages
         run: |
-          unzip -t releases/v1.4.0/skill.zip
-          for f in releases/v1.4.0/charly-chatgpt-project.zip releases/v1.4.0/charly-claude-project.zip releases/v1.4.0/charly-gemini-project.zip releases/v1.4.0/charly-universal-project.zip; do
-            unzip -t "$f"
-            test "$(unzip -Z1 "$f" | wc -l)" -eq 8
+          python scripts/build_skill_release.py
+          python scripts/build_project_releases.py
+      - name: Check LIVE policy and packaged knowledge
+        run: |
+          python -m unittest discover -s tests -v
+          python scripts/validate_release.py
+          for package in releases/v1.5.0/*.zip; do
+            unzip -tq "$package"
           done
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          r=json.loads(Path('releases/v1.4.0/project-validation-report.json').read_text(encoding='utf-8'))
-          assert r['status']=='PASS'
-          assert r['same_core_kb_across_project_packages'] is True
-          assert r['kb_live_enabled'] is True
-          PY
-      - name: Publish validated runtime and packages
+      - name: Compare release packages with tracked artifacts
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add src/kb/charly_knowledge.jsonl.gz src/kb/charly_relations.jsonl src/kb/charly_sources.jsonl src/kb/charly_kb_manifest.json skill.zip releases/v1.4.0
-          if ! git diff --cached --quiet; then
-            git commit -m 'Build validated v1.4.0 release [skip ci]'
-            git push
-          fi
+          git diff --exit-code -- skill.zip releases
+          test -z "$(git ls-files --others --exclude-standard releases)"
