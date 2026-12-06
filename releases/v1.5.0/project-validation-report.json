@@ -1,0 +1,69 @@
+{
+  "release": "v1.5.0",
+  "status": "PASS",
+  "scope": "offline artifact and knowledge integrity",
+  "stable_version": "1.4.0",
+  "spec_version": "1.5",
+  "ontology_version": "0.4.0",
+  "runtime_active": 115,
+  "relations_runtime": 126,
+  "sources": 17,
+  "competences_active": 16,
+  "reference_test_ids_resolved": 40,
+  "active_live_sources": 3,
+  "standby_live_sources": 4,
+  "packages": [
+    {
+      "platform": "skill",
+      "file": "skill.zip",
+      "sha256": "fa789455a211306cd15fc2444703fd7afbe920f4f6300ae21729cca810708d39",
+      "size_bytes": 31770,
+      "entries": 13
+    },
+    {
+      "platform": "claude-skill",
+      "file": "charly-claude-skill.zip",
+      "sha256": "9fd627e46f0ea94ea0ecaf373ee18a01006136042f476e59f65b7d3813bfdca3",
+      "size_bytes": 31479,
+      "entries": 12
+    },
+    {
+      "platform": "chatgpt",
+      "file": "charly-chatgpt-project.zip",
+      "sha256": "9524ca1bee9ea68704356a3c48836f1794a8f805fe6639083e54f93c1dba9054",
+      "size_bytes": 30661,
+      "entries": 10
+    },
+    {
+      "platform": "claude",
+      "file": "charly-claude-project.zip",
+      "sha256": "688a670141a33f466359265487291daa7ee0a4f674091d5e2b5c88d2434b234f",
+      "size_bytes": 30639,
+      "entries": 10
+    },
+    {
+      "platform": "gemini",
+      "file": "charly-gemini-project.zip",
+      "sha256": "d3d2ec6ce0ba549a7dfd595c2f24b9398e57a668eb29696b3abe6ef63116e3b6",
+      "size_bytes": 30641,
+      "entries": 10
+    },
+    {
+      "platform": "universal",
+      "file": "charly-universal-project.zip",
+      "sha256": "fdfcee6cc61d80779325311a2fd8fa7a0c49bdd17e0f311ae5987d39d6613d10",
+      "size_bytes": 30595,
+      "entries": 10
+    }
+  ],
+  "shared_kb_hashes": {
+    "charly_knowledge.jsonl": "a8595a2d8bd5518238c7019b0b416659e8be633251adf2729f3a8cf4d90c9ab3",
+    "charly_relations.jsonl": "3d96ae6496f4f8e7291b101b473e0387228926a90f51ebcbfa8bbd73cda6c54b",
+    "charly_sources.jsonl": "2f02c8848fc0dada1e06e482e3fbf24228dd584918448010f938bf48b90a0dbd",
+    "charly_competences.jsonl": "4164ad1e665bdb4f6e9a2347d2187034b37e6621c8bb46b1ea0177a4a7009663",
+    "charly_schema.json": "4d962d7cb827c81ac1332c725a0c2115d135c0a09fa5caa814bd6c721d1676c7",
+    "charly_kb_manifest.json": "5cf27096766f557b40076049a7c66ce262d2167b3b987b82b9353894e8614714",
+    "charly_live_sources.json": "687b6ed4d66b4f1f83d2b0be951cf17efa5246bfb6d2ad8eca99f59c8e1e73a4",
+    "charly_live.md": "6ff19ec5c258aea38e08a8433a4ed76b228d7b32439d184f6959348dbd0ef3d5"
+  }
+}
