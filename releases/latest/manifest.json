@@ -1,0 +1,108 @@
+{
+  "kb_version": "0.5.0-rc6",
+  "schema_version": "2.1",
+  "fiche_model_version": "fiche-type-programme decision-14 2026-12-19 + format vrai-faux §10.2 (40 fiches Défis, 2026-12-21)",
+  "spec_charlykb": "v1.7 actualisée 2026-12-21 (trois verrous ; preuve non prérequis ; lots 1 à 4 contrat concepts schéma 2.0 ; vrai/faux schéma 2.1, promotion vrai/faux)",
+  "contrat_donnees": {
+    "schema_version": "2.1",
+    "source": "CharlyKB §13.1",
+    "champs_vrai_faux": [
+      "fiches[].enonce",
+      "fiches[].verdict (vrai|faux|trompeur|non_etabli)",
+      "fiches[].verdict_date",
+      "fiches[].justification",
+      "fiches[].fiche_liee",
+      "fiches[].theme",
+      "fiches[].nature_enonce",
+      "fiches[].note_circulation",
+      "fiches[].concept",
+      "fiches[].concepts_lies[]"
+    ],
+    "champs_concepts": [
+      "knowledge.concepts[] identifiants Admis",
+      "sources.concepts[] identifiants",
+      "extraits[].concepts[] identifiants"
+    ],
+    "extraits": "index de métadonnées embarqué, texte intégral hors JSON",
+    "orphelins": {
+      "knowledge_sans_concept": 0,
+      "knowledge_segments_non_reconnus": 106,
+      "knowledge_avec_segment_non_reconnu": 90,
+      "knowledge_segments_ambigus": 62,
+      "knowledge_avec_segment_ambigu": 62,
+      "sources_sans_concept": 41,
+      "sources_citees": 117,
+      "extraits_sans_concept": 108,
+      "extraits_lies_connaissance_ou_fiche": 83
+    }
+  },
+  "regle_preuve": "preuve non prérequis (Max, 2026-12-21) : connaissance sans preuve localisée validée telle quelle, signalement besoin de sourcer / preuve à rattacher porté dans la connaissance ; checking non bloquant, ni dérogation ni contournement",
+  "decision_fiches": "67 fiches VALIDE dans les données : 27 historiques + 40 vrai/faux promues Validée le 2026-12-21 (« Ok vas y promeut les ») ; status_registre conservé (44 Validées, 23 À valider) ; publication v1.7.0 sur go de Max le 2026-12-21",
+  "spec_david_pocket": "v0.18 chapitre 6",
+  "compiled_at": "2026-12-21T21:40:54+01:00",
+  "published_at": "2026-12-21T21:43:07+01:00",
+  "statut": "PUBLIÉ — release v1.7.0 dans maximatique/CharlyNE (candidate 0.5.0-rc6)",
+  "source": "Registre de pilotage CharlyKB + fiches rédigées + runtime v1.5.0 (assertions)",
+  "counts": {
+    "concepts": 225,
+    "knowledge": 200,
+    "relations": 221,
+    "fiches": 67,
+    "sources": 150,
+    "extraits_registre": 906,
+    "competences": 16,
+    "index_terms": 1655,
+    "knowledge_active_sans_preuve_localisee_signalees": 28,
+    "knowledge_sans_preuve_localisee_signalees": 70,
+    "fiches_valide": 67,
+    "fiches_vrai_faux": 40,
+    "fiches_a_valider": 0,
+    "extraits_index": 906,
+    "orphelins": {
+      "knowledge_sans_concept": 0,
+      "knowledge_segments_non_reconnus": 106,
+      "knowledge_avec_segment_non_reconnu": 90,
+      "knowledge_segments_ambigus": 62,
+      "knowledge_avec_segment_ambigu": 62,
+      "sources_sans_concept": 41,
+      "sources_citees": 117,
+      "extraits_sans_concept": 108,
+      "extraits_lies_connaissance_ou_fiche": 83
+    }
+  },
+  "sha256": "97fef6e1d7dcc698c48b15092d638e11006019f94c13c9e80db27195677c245a",
+  "sha256_scope": "contenu hors manifeste, JSON canonique trié compact",
+  "release_proposee": "v1.7.0 publiée sur go de Max le 2026-12-21, après v1.6.0 (rc4, schéma 2.0) ; candidate 0.5.0-rc6, schéma 2.1",
+  "checkings": {
+    "bloquants_en_echec": 0,
+    "non_bloquants_en_echec": 4
+  },
+  "release": "v1.7.0",
+  "release_url": "https://github.com/maximatique/CharlyNE/tree/main/releases/v1.7.0",
+  "manifest_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/manifest.json",
+  "kb_core_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/kb-core.json",
+  "pointeur_latest": true,
+  "latest_release": "v1.7.0",
+  "latest_mis_a_jour_le": "2026-12-21",
+  "regle_latest": "URL stable de connexion pour les IA et David Pocket : lire ce manifeste en premier, vérifier version et empreinte SHA-256, ne basculer que si la version est plus récente que celle en service. Chaque nouvelle release met à jour releases/latest/ dans le même geste de publication ; checking bloquant si latest ne désigne pas la release publiée. Les dossiers versionnés releases/vX.Y.Z/ restent l'historique immuable.",
+  "manifest_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.7.0/manifest.json",
+  "kb_core_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.7.0/kb-core.json",
+  "urls_stables": {
+    "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/manifest.json",
+    "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/kb-core.json",
+    "kb_core_jsonl": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/kb-core.jsonl",
+    "schema": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/schema.json",
+    "checkings": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/checkings.json",
+    "rapport_compilation": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/rapport-compilation.md",
+    "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/RELEASE.md"
+  },
+  "urls_versionnees": {
+    "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.7.0/manifest.json",
+    "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.7.0/kb-core.json",
+    "kb_core_jsonl": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.7.0/kb-core.jsonl",
+    "schema": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.7.0/schema.json",
+    "checkings": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.7.0/checkings.json",
+    "rapport_compilation": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.7.0/rapport-compilation.md",
+    "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.7.0/RELEASE.md"
+  }
+}

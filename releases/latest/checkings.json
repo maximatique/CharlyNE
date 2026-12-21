@@ -1,0 +1,270 @@
+[
+  {
+    "checking": "Identifiants concepts uniques",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Parents ontologie existants",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Identifiants sources uniques",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Dates sources ISO ou null explicite",
+    "bloquant": false,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "84 sources sans date au Registre : date null portée, jamais inventée"
+  },
+  {
+    "checking": "Extraits : identifiants uniques",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Extraits : empreinte SHA-256 et longueur présentes",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Extraits : localisateur présent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Identifiants connaissances uniques",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Sources citées par les connaissances existantes au Registre",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Assertions présentes pour toutes les connaissances",
+    "bloquant": false,
+    "verdict": "ÉCHEC",
+    "nombre_echecs": 87,
+    "exemples": [
+      "NE-ID-006",
+      "CHARLY-METH-015",
+      "CHARLY-METH-016",
+      "NE-FIN-002",
+      "NE-RET-002",
+      "NE-ECO-007",
+      "NE-SAN-006",
+      "NE-ARG-008",
+      "NE-OBJ-001",
+      "NE-FAQ-001"
+    ],
+    "detail": "87 connaissances du Registre sans assertion dans le runtime v1.5.0 : titre et statut portés, assertion null"
+  },
+  {
+    "checking": "Aucun ARBITRATION_REQUIRED compilé",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Relations : cibles existantes",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Relations : aucun doublon",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Relations : source déclarée",
+    "bloquant": false,
+    "verdict": "ÉCHEC",
+    "nombre_echecs": 52,
+    "exemples": [
+      "NE-FIN-001 -PART_OF-> NE-PROG-001",
+      "NE-FIN-002 -PART_OF-> NE-PROG-001",
+      "NE-FIN-003 -PART_OF-> NE-PROG-001",
+      "NE-FIN-004 -PART_OF-> NE-PROG-001",
+      "NE-STATE-001 -PART_OF-> NE-PROG-001",
+      "NE-STATE-002 -PART_OF-> NE-PROG-001",
+      "NE-STATE-003 -PART_OF-> NE-PROG-001",
+      "NE-STATE-004 -PART_OF-> NE-PROG-001",
+      "NE-STATE-005 -PART_OF-> NE-PROG-001",
+      "NE-INST-001 -PART_OF-> NE-PROG-001"
+    ],
+    "detail": "Relations sans source : signalées, non publiées comme établies (REQ-REL-001)"
+  },
+  {
+    "checking": "Fiches : fichiers retrouvés pour toutes les lignes Registre",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Vrai/faux : énoncé, verdict admis, date, justification, fiche liée existante",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "40 fiches vrai/faux pour les Défis David Pocket ; aucune fake news documentée avec circulation, nature de l'énoncé portée"
+  },
+  {
+    "checking": "Vrai/faux : statut VALIDE après promotion Max 2026-12-21",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Rendu militant : aucun identifiant technique dans le corps des fiches",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Fake news sans source de circulation documentée refusées",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Preuves fiches : extraits cités existants au Registre Extraits",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Niveau 1 identique entre YAML et corps lecture",
+    "bloquant": false,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Structure fiche type : sections présentes",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Statuts fiches : 67 VALIDE dans les données, statut Registre conservé",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "Décisions Max 2026-12-21 : 27 fiches validées ; 40 vrai/faux créés puis promus (« Ok vas y promeut les »)"
+  },
+  {
+    "checking": "Preuves localisées : signalement non bloquant (preuve non prérequis, Max 2026-12-21)",
+    "bloquant": false,
+    "verdict": "ÉCHEC",
+    "nombre_echecs": 28,
+    "exemples": [
+      "CHARLY-METH-014",
+      "CHARLY-METH-005",
+      "CHARLY-METH-013",
+      "NE-ID-006",
+      "CHARLY-METH-010",
+      "CHARLY-METH-003",
+      "CHARLY-METH-007",
+      "CHARLY-METH-008",
+      "CHARLY-METH-009",
+      "CHARLY-METH-001"
+    ],
+    "detail": "Connaissances ACTIVE sans preuve localisée : validées telles quelles, signalement porté dans chaque connaissance (preuve_statut, preuve_a_rattacher, signalement_preuve) ; ni dérogation ni contournement, la règle du §13.2"
+  },
+  {
+    "checking": "Signalement preuve porté dans chaque connaissance concernée",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Concepts référencés : identifiants existants et admis",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "Tout identifiant de concept référencé par une connaissance, une source ou un extrait doit exister et être Admis ; sinon échec bloquant (§13.2)"
+  },
+  {
+    "checking": "Rattachement concepts : orphelins signalés, non bloquant (lot 1)",
+    "bloquant": false,
+    "verdict": "ÉCHEC",
+    "nombre_echecs": 10,
+    "exemples": [
+      "SRC-PROG-2026",
+      "SRC-FAQ-2026",
+      "SRC-MEDIA-2026",
+      "SRC-MANIFESTE-2026",
+      "SRC-CANNES-2026",
+      "SRC-BAYEUX-2026-000006040",
+      "SRC-BAYEUX-2026-000303960",
+      "SRC-BAYEUX-2026-000677680",
+      "SRC-BAYEUX-2026-000832000",
+      "SRC-BAYEUX-2026-001109440"
+    ],
+    "detail": "Connaissances sans concept : 0/200 ; segments non reconnus : 106 sur 90 connaissances ; segments ambigus non tranchés : 62 sur 62 connaissances (libellé porté par plusieurs concepts, parent ne désambiguïsant pas ; conversion lot 2) ; sources sans concept déclaré : 41/150 (colonne Concepts ajoutée au lot 1, remplissage lot 3) ; extraits sans concept déclaré : 108/906 (colonne ajoutée au lot 1, rattachement par lots thématiques lot 4) ; extraits liés à une connaissance ou une fiche : 83/906. Aucun rattachement inventé."
+  },
+  {
+    "checking": "Index extraits : métadonnées complètes, texte intégral hors JSON",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  }
+]
