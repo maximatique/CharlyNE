@@ -1,0 +1,70 @@
+{
+  "kb_version": "0.5.0-rc4",
+  "schema_version": "2.0",
+  "fiche_model_version": "fiche-type-programme decision-14 2026-12-19",
+  "spec_charlykb": "v1.7 actualisée 2026-12-21 (trois verrous ; preuve non prérequis ; lots 1 à 4 contrat concepts schéma 2.0)",
+  "contrat_donnees": {
+    "schema_version": "2.0",
+    "source": "CharlyKB §13.1",
+    "champs_concepts": [
+      "knowledge.concepts[] identifiants Admis",
+      "sources.concepts[] identifiants",
+      "extraits[].concepts[] identifiants"
+    ],
+    "extraits": "index de métadonnées embarqué, texte intégral hors JSON",
+    "orphelins": {
+      "knowledge_sans_concept": 0,
+      "knowledge_segments_non_reconnus": 106,
+      "knowledge_avec_segment_non_reconnu": 90,
+      "knowledge_segments_ambigus": 62,
+      "knowledge_avec_segment_ambigu": 62,
+      "sources_sans_concept": 41,
+      "sources_citees": 117,
+      "extraits_sans_concept": 108,
+      "extraits_lies_connaissance_ou_fiche": 83
+    }
+  },
+  "regle_preuve": "preuve non prérequis (Max, 2026-12-21) : connaissance sans preuve localisée validée telle quelle, signalement besoin de sourcer / preuve à rattacher porté dans la connaissance ; checking non bloquant, ni dérogation ni contournement",
+  "decision_fiches": "27 fiches en statut VALIDE dans les données (Max, 2026-12-21) ; status_registre conservé",
+  "spec_david_pocket": "v0.18 chapitre 6",
+  "compiled_at": "2026-12-21T13:34:30+01:00",
+  "published_at": "2026-12-21T13:39:01+01:00",
+  "statut": "PUBLIÉ — release v1.6.0 dans maximatique/CharlyNE (candidate 0.5.0-rc4)",
+  "source": "Registre de pilotage CharlyKB + fiches rédigées + runtime v1.5.0 (assertions)",
+  "counts": {
+    "concepts": 225,
+    "knowledge": 200,
+    "relations": 221,
+    "fiches": 27,
+    "sources": 150,
+    "extraits_registre": 906,
+    "competences": 16,
+    "index_terms": 1559,
+    "knowledge_active_sans_preuve_localisee_signalees": 28,
+    "knowledge_sans_preuve_localisee_signalees": 70,
+    "fiches_valide": 27,
+    "extraits_index": 906,
+    "orphelins": {
+      "knowledge_sans_concept": 0,
+      "knowledge_segments_non_reconnus": 106,
+      "knowledge_avec_segment_non_reconnu": 90,
+      "knowledge_segments_ambigus": 62,
+      "knowledge_avec_segment_ambigu": 62,
+      "sources_sans_concept": 41,
+      "sources_citees": 117,
+      "extraits_sans_concept": 108,
+      "extraits_lies_connaissance_ou_fiche": 83
+    }
+  },
+  "sha256": "98ae7d630d5d854828d7a12a9c5f85e8907fcd997f89443d4fb60cab8de79cb8",
+  "sha256_scope": "contenu hors manifeste, JSON canonique trié compact",
+  "release_proposee": "v1.6.0 (à confirmer par Max, après v1.5.0) — nouvelle release CharlyNé KB dans maximatique/CharlyNE, après relecture ; candidate 0.5.0-rc4, précédentes 0.5.0-rc2 et 0.5.0-rc1",
+  "checkings": {
+    "bloquants_en_echec": 0,
+    "non_bloquants_en_echec": 4
+  },
+  "release": "v1.6.0",
+  "release_url": "https://github.com/maximatique/CharlyNE/tree/main/releases/v1.6.0",
+  "manifest_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.6.0/manifest.json",
+  "kb_core_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.6.0/kb-core.json"
+}
