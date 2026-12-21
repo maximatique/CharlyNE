@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CharlyKB kb-core",
+  "version": "2.1",
+  "type": "object",
+  "required": [
+    "manifest",
+    "concepts",
+    "knowledge",
+    "relations",
+    "fiches",
+    "sources",
+    "extraits",
+    "competences",
+    "index"
+  ],
+  "properties": {
+    "manifest": {
+      "type": "object",
+      "required": [
+        "kb_version",
+        "schema_version",
+        "fiche_model_version",
+        "counts",
+        "sha256",
+        "contrat_donnees"
+      ]
+    },
+    "concepts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "type",
+          "status"
+        ]
+      }
+    },
+    "knowledge": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "concepts",
+          "concepts_path",
+          "concepts_non_reconnus",
+          "concepts_ambigus",
+          "status",
+          "proofs",
+          "preuve_statut",
+          "preuve_a_rattacher",
+          "relations"
+        ],
+        "properties": {
+          "concepts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "concepts_path": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "relations": {
+      "type": "object"
+    },
+    "fiches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "format",
+          "status",
+          "levels",
+          "body",
+          "knowledge",
+          "proofs",
+          "questions",
+          "related"
+        ],
+        "properties": {
+          "enonce": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "verdict": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "vrai",
+              "faux",
+              "trompeur",
+              "non_etabli",
+              null
+            ]
+          },
+          "verdict_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "justification": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fiche_liee": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "theme": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "nature_enonce": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "status",
+          "concepts"
+        ],
+        "properties": {
+          "concepts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "extraits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "source_label",
+          "locator",
+          "status",
+          "chars",
+          "sha256",
+          "concepts",
+          "knowledge",
+          "fiches"
+        ],
+        "properties": {
+          "concepts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "knowledge": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "fiches": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "texte"
+              ]
+            },
+            {
+              "required": [
+                "text"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "competences": {
+      "type": "array"
+    },
+    "index": {
+      "type": "object"
+    }
+  }
+}
