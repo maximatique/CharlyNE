@@ -1,0 +1,329 @@
+[
+  {
+    "checking": "Concepts : identifiants uniques",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Concepts : concordance des identifiants registre",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Sources : identifiants uniques",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Sources : concordance des identifiants registre",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Extraits : identifiants uniques",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Extraits : concordance des identifiants registre",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Connaissances : identifiants uniques",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Connaissances : concordance des identifiants registre",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Fiches : identifiants uniques",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Fiches : concordance des identifiants registre",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Sources : statuts identiques au registre",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Extraits : statuts, empreintes et longueurs identiques au registre",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "643 validations nouvelles : intégrité texte/empreinte contrôlée ; les autres empreintes sont reprises de v1.7.0."
+  },
+  {
+    "checking": "Extraits : localisateur présent, texte intégral hors JSON",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Ontologie : parents existants, cycles absents",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Concepts référencés : identifiants admis",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Connaissances : statuts identiques au registre",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Aucun ARBITRATION_REQUIRED compilé",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Source retirée : aucune référence résiduelle",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Sources citées par les connaissances existantes",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Sources des preuves fiches : référence canonique ou référence éditoriale explicitement non validée",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "8 références éditoriales historiques hors registre, non probantes."
+  },
+  {
+    "checking": "Extraits cités : identifiants existants",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Relations : cibles, origines et sources existantes",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Relations : aucun doublon",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Relations : copie locale concordante",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Fiches : statuts validés concordants",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Vrai/faux : énoncé, verdict admis, date, justification, fiche liée existante",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Corps des fiches et contenu vrai/faux inchangés depuis v1.7.0",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "Contrôles de rendu et de contenu hérités de v1.7.0 ; aucun reformatage ni réécriture."
+  },
+  {
+    "checking": "Signalement preuve porté dans chaque connaissance concernée",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Assertions présentes pour toutes les connaissances",
+    "bloquant": false,
+    "verdict": "ÉCHEC",
+    "nombre_echecs": 75,
+    "exemples": [
+      "NE-ID-006",
+      "CHARLY-METH-015",
+      "CHARLY-METH-016",
+      "NE-FIN-002",
+      "NE-RET-002",
+      "NE-ECO-007",
+      "NE-SAN-006",
+      "NE-ARG-008",
+      "NE-OBJ-001",
+      "NE-FAQ-001"
+    ],
+    "detail": "12 assertions des fiches KBcore existantes réintégrées sans promotion de statut."
+  },
+  {
+    "checking": "Relations : source déclarée",
+    "bloquant": false,
+    "verdict": "ÉCHEC",
+    "nombre_echecs": 65,
+    "exemples": [
+      "CHARLY-METH-003 RELATED_TO CHARLY-METH-002",
+      "CHARLY-METH-004 RELATED_TO CHARLY-METH-012",
+      "CHARLY-METH-007 RELATED_TO CHARLY-METH-008",
+      "CHARLY-METH-008 RELATED_TO CHARLY-METH-010",
+      "CHARLY-METH-009 RELATED_TO CHARLY-METH-004",
+      "CHARLY-METH-010 RELATED_TO CHARLY-METH-005",
+      "CHARLY-METH-011 SUPPORTS CHARLY-METH-002",
+      "CHARLY-METH-012 SUPPORTS CHARLY-METH-002",
+      "CHARLY-METH-013 IMPLEMENTS CHARLY-METH-005",
+      "CHARLY-METH-014 PART_OF NE-CAL-01"
+    ],
+    "detail": "Relations sans source conservées comme non établies."
+  },
+  {
+    "checking": "Connaissances ACTIVE : preuve localisée",
+    "bloquant": false,
+    "verdict": "ÉCHEC",
+    "nombre_echecs": 29,
+    "exemples": [
+      "NE-CAL-01",
+      "CHARLY-METH-014",
+      "CHARLY-METH-005",
+      "CHARLY-METH-013",
+      "NE-ID-006",
+      "CHARLY-METH-010",
+      "CHARLY-METH-003",
+      "CHARLY-METH-007",
+      "CHARLY-METH-008",
+      "CHARLY-METH-009"
+    ],
+    "detail": "Preuve non prérequis, signalement conservé."
+  },
+  {
+    "checking": "Rattachement concepts : orphelins signalés",
+    "bloquant": false,
+    "verdict": "ÉCHEC",
+    "nombre_echecs": 149,
+    "exemples": [
+      "SRC-PROG-2026",
+      "SRC-FAQ-2026",
+      "SRC-MEDIA-2026",
+      "SRC-MANIFESTE-2026",
+      "SRC-CANNES-2026",
+      "SRC-RAG-2026",
+      "SRC-BASE-2025",
+      "SRC-FICHENOUVELLEENERGIE-SWIPETONVOTE",
+      "SRC-FICHE-AINSI-VA-LA-FRANCE-2025",
+      "SRC-FAQ-13-RETAILLEAU"
+    ],
+    "detail": "Pas de rattachement inventé. Segments historiques non reconnus/ambigus conservés."
+  },
+  {
+    "checking": "Fichiers des fiches : statut historique distinct du registre",
+    "bloquant": false,
+    "verdict": "ÉCHEC",
+    "nombre_echecs": 23,
+    "exemples": [
+      "FT-SAN-001",
+      "FT-AGR-001",
+      "FT-DEC-001",
+      "FT-SEC-001",
+      "FT-IMM-001",
+      "FT-ECO-002",
+      "FT-SOU-001",
+      "FT-DOC-001",
+      "FT-DL-001",
+      "FT-RET-001"
+    ],
+    "detail": "Méta-données des maîtres non modifiées par la compilation."
+  },
+  {
+    "checking": "Validation du schéma JSON 2.1",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "Validation des contraintes présentes dans le schéma versionné."
+  }
+]

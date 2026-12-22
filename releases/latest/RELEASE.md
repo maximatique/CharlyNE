@@ -1,27 +1,41 @@
-# CharlyNé KB — latest (pointeur stable, désigne actuellement v1.7.0)
+# CharlyKB v1.8.0 — 22 décembre 2026
 
-> URL stable de connexion pour les IA et David Pocket : https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/manifest.json — lire ce manifeste en premier, vérifier version et empreinte, ne basculer que si la version est plus récente. Chaque nouvelle release met à jour ce dossier `releases/latest/` dans le même geste ; les dossiers versionnés restent l'historique.
+Compilation incrémentale **0.5.0-rc7**, schéma **2.1** inchangé, à partir de la v1.7.0 et de l'état réel du registre.
 
-Release publiée le 2026-12-21T21:43:07+01:00 (Europe/Paris), candidate 0.5.0-rc6, schéma de données 2.1.
-Source unique : ce dossier dans maximatique/CharlyNE. Pas de package zip par LLM : les utilisateurs LLM téléchargent les fichiers ci-dessous et utilisent l'instruction copier-coller fournie par David Pocket.
+## Évolution
 
-## Nouveauté v1.7.0
-- Ajout de 40 fiches vrai/faux pour les Défis David Pocket (19 vrai / 21 faux), promues Validée par Max le 2026-12-21. Total : 67 fiches en statut VALIDE (27 historiques + 40 vrai/faux).
-- Schéma 2.1 : champs vrai/faux `enonce`, `verdict`, `verdict_date`, `justification`, `fiche_liee`, `theme`, `nature_enonce`, `note_circulation`, `concept`, `concepts_lies[]`.
-- Aucune fake news documentée avec circulation dans la base : les énoncés faux sont des objections reconstruites ou rapportées, étiquetées comme telles. Arbitrages ouverts non tranchés.
+| Indicateur | v1.7.0 | v1.8.0 |
+|---|---:|---:|
+| Sources | 150 | 149 |
+| Sources actives | 75 | 149 |
+| Extraits | 906 | 906 |
+| Extraits VALIDE | 262 | 905 |
+| Fiches validées au registre | 44 | 67 |
+| Connaissances | 200 | 200 |
+| Connaissances avec assertion | 113 | 125 |
+| Concepts | 225 | 225 |
+| Relations | 221 | 221 |
+| Fiches | 67 | 67 |
+| Vrai/faux | 40 | 40 |
 
-## Fichiers
-- `manifest.json` — manifeste, compteurs, empreinte SHA-256, limites connues. À lire en premier.
-- `kb-core.json` — base compilée complète : 225 concepts, 200 connaissances (120 actives, 80 propositions), 221 relations, 67 fiches en statut VALIDE, 150 sources, index de métadonnées des 906 extraits (texte intégral hors JSON), 16 compétences, index inversé 1 655 termes.
-- `kb-core.jsonl` — même contenu en JSONL.
-- `schema.json` — schéma 2.1 du contrat de données.
-- `checkings.json` — résultats des contrôles déterministes : 0 checking bloquant en échec.
-- `rapport-compilation.md` — rapport complet.
+75 sources promues ACTIVE, une source interne retirée. 643 extraits nouvellement validés (641 VALIDE_REFERENCE, 2 A_VALIDER). Contrôle des longueurs et SHA-256 des 643 textes. Une extraction validée n'atteste ni l'attribution audio ni la véracité d'une affirmation. Presse : référence, pas preuve automatique.
 
-## Limites connues, assumées
-- Preuve non prérequis : 28 connaissances actives sans preuve localisée portent le signalement « besoin de sourcer / preuve à rattacher » ; 70 au total signalées.
-- Rattachement concepts : connaissances 200/200, sources 109/150 (41 signalées), extraits 798/906 (108 signalés). Orphelins portés au manifeste.
-- 87 connaissances sans assertion rédigée, 52 relations sans source déclarée.
-- Écarts chiffres non tranchés portés tels quels (80 / au moins 200 / 200–300 Md€, 400 € par salarié annoncé à qualifier, désendettement conservé).
+12 assertions provenant des fiches KBcore déjà enregistrées PROP-VA-001 à PROP-VA-012 ont été restaurées dans le JSON, avec rattachement aux extraits correspondants ; elles restent Proposition, et leurs références restent A_VALIDER comme preuves. Aucun nouvel identifiant ni brouillon non enregistré n'est ajouté.
 
-Initiative indépendante de soutiens. Ce projet ne dépend ni de Nouvelle Énergie ni de David Lisnard.
+## Retrait de source
+
+SRC-SPEC-001 est retirée de la compilation sur décision de Max : 17 connaissances, 1 fiche et 13 relations concernées. Pas de source de substitution inventée. Le calendrier électoral non confirmé n'est plus présenté avec des dates précises. Les relations sans source demeurent non établies. 64 références historiques ont été normalisées vers leur identifiant source enregistré ; 8 références éditoriales de guides hors registre restent référence A_VALIDER.
+
+## Classement simple, contrat inchangé
+
+- Domaine : réutiliser les 12 domaines Admis de l'ontologie et remonter les parents des concepts existants ; plusieurs domaines possibles, sinon non classé. Ne pas réactiver les domaines Dépréciés.
+- Type : réutiliser knowledge.type_format (famille avant la barre oblique), fiches.type et fiches.format (vrai-faux prioritaire pour ce format).
+- Certitude : distinguer statut éditorial et qualité de preuve. Non documentée si assertion absente ou preuve à rattacher ; À confirmer si proposition, référence seule, statut de preuve non validé, ou attribution non vérifiée ; Établie uniquement si l'assertion est circonscrite et soutenue par une preuve directe suffisamment vérifiée. Le statut VALIDE ne suffit pas. Pour une fiche, ne pas afficher Établie si une affirmation centrale reste à confirmer. Pas de colonnes ou de taxonomie parallèles.
+
+## Compatibilité
+
+Le JSONL est l'export des 200 connaissances, une par ligne. Le manifeste stable et la version historique pointent vers le même contenu hors manifeste ; SHA-256 canonique : c7fca7fb4fb6c789775258066222da2fa6cac8ddc61b41cdb470fe4140797cd8.
+
+## Limites
+
+Compilateur incrémental : corps des fiches et vrai/faux inchangés. 23 statuts de fichiers maîtres restent historiquement A_VALIDER malgré validation du registre. Les maîtres Drive et les spécifications ne sont pas réécrits dans cette publication. 4 brouillons non enregistrés ne sont pas inclus. 5 contrôles non bloquants signalent les manques. Le contrôle de texte ne remplace pas l'écoute des sources audio. Les index de recherche ont été ajustés pour les assertions réintégrées et le calendrier.
