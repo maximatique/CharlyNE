@@ -45,6 +45,18 @@ La KB réunit les sources, les extraits localisés, les connaissances, les relat
 
 **[Consulter la dernière release](releases/latest/)** · [Notes de version](releases/latest/RELEASE.md) · [Rapport de compilation](releases/latest/rapport-compilation.md)
 
+## Connecter son assistant IA à la dernière release
+
+Les [instructions actuelles des assistants IA](assistants/) imposent la consultation du manifeste GitHub `latest` pour chaque demande nécessitant la KB, puis le chargement de la release compatible et la vérification d'intégrité lorsque les outils le permettent. Elles remplacent le protocole de la KB embarquée des distributions historiques.
+
+- [ChatGPT / Codex](assistants/CHATGPT_INSTRUCTIONS.md)
+- [Claude](assistants/CLAUDE_INSTRUCTIONS.md)
+- [Gemini](assistants/GEMINI_INSTRUCTIONS.md)
+- [Instructions universelles](assistants/INSTRUCTIONS.md)
+- [Skill CharlyNÉ](assistants/charly-coach-militant-ne/SKILL.md)
+
+Les assistants déjà installés doivent recevoir ces instructions une fois ; les consultations suivantes utiliseront le manifeste distant si les outils de la plateforme le permettent. Les anciennes archives ne sont pas modifiées.
+
 ## Accéder à CharlyKB
 
 Les liens stables pointent vers la dernière version publiée. Les releases versionnées permettent de retrouver les versions historiques.
