@@ -1,11 +1,7 @@
-# Rapport de compilation Atlas — v1.10.0
+# Rapport Atlas — v1.11.0
 
-Date : 2026-12-26T16:25:00+01:00. Référence : v1.9.0, empreinte canonique c36d75c1e6b0f78daa8ff72efd7600ad8a391ef95d6ddb4fade3f6ac7e8a0074.
+Référence v1.10.0 ; compilation 2026-12-26T17:06:36+01:00. Les 28 extraits du lot sont intègres et rapprochés. 24 sont reliés aux objets existants (18 connaissances, 10 fiches) ; six nouvelles connaissances restent propositions privées hors JSON, dont quatre passages sans cible historique. Les trois rôles documentaires ont maintenu les assertions et statuts historiques ; Atlas n’a pas transformé les références ASR en preuves indépendantes.
 
-Brutus : 35/35 SHA-256, longueurs, passages sources, bornes temporelles vidéo et URL contrôlés. 660 repères ASR ; 5 blocs exclus conservés hors index.
-Cortex : NE-FIN-005 validée comme constat statistique (pas preuve d'un engagement). Quatre rattachements vidéo strictement documentaires ; les autres extraits conservent leurs concepts, sans assertion extrapolée.
-Argos : FT-ECO-003 v0.2 validée ; quatre maîtres de fiches enrichis d'une référence documentaire, statut inchangé. Anciennes assertions et corps publiés conservés.
-Atlas : 79 checkings dont 21 contrôles actuels de compilation, contrôles historiques hérités, tests négatifs et régression ; 0 bloquant en échec. 7 non-bloquants signalés. Empreinte du contenu hors manifeste : 5d022721c0963e3a0bab837da6b2ead118da2117376fa6b8149e9eb2b09925eb.
+Registre 207 connaissances, 201 dans le JSON. 115 extraits liés à une connaissance ou fiche, contre 91 auparavant. Contrôles bloquants en échec : 0 ; alertes non bloquantes : 8 dont les réserves historiques et l’écart de titre NE-ID-007. Empreinte canonique : af7e11d86447f04c2b48c87e4d8c362238da82139c0cdd536a5150812dfd5821. Retour arrière : rétablir atomiquement le pointeur latest vers v1.10.0.
 
-Les données Insee 2025 sont provisoires. L'audio DLIVE n'a pas été vérifié ; ne pas assimiler les propos de la transcription à des faits indépendamment corroborés. Les incohérences anciennes des maîtres et états restent tracées et ne sont pas promues ; un extrait Bayeux reste en attente hors lot.
-Retour arrière : rétablir atomiquement releases/latest à la version précédente, sans effacer l'historique.
+Aucun nouvel énoncé chiffré certifié ; audio DLIVE non vérifié. Aucun changement de schéma.

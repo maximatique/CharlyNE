@@ -1,0 +1,120 @@
+{
+  "kb_version": "0.5.0-rc10",
+  "schema_version": "2.1",
+  "fiche_model_version": "fiche-type-programme + vrai-faux schéma 2.1",
+  "spec_charlykb": "v1.8.1 (26 décembre 2026)",
+  "contrat_donnees": {
+    "schema_version": "2.1",
+    "source": "CharlyKB §13.1",
+    "champs_vrai_faux": [
+      "fiches[].enonce",
+      "fiches[].verdict (vrai|faux|trompeur|non_etabli)",
+      "fiches[].verdict_date",
+      "fiches[].justification",
+      "fiches[].fiche_liee",
+      "fiches[].theme",
+      "fiches[].nature_enonce",
+      "fiches[].note_circulation",
+      "fiches[].concept",
+      "fiches[].concepts_lies[]"
+    ],
+    "champs_concepts": [
+      "knowledge.concepts[] identifiants Admis",
+      "sources.concepts[] identifiants",
+      "extraits[].concepts[] identifiants"
+    ],
+    "extraits": "index de métadonnées embarqué, texte intégral hors JSON",
+    "orphelins": {
+      "knowledge_sans_concept": 0,
+      "knowledge_segments_non_reconnus": 106,
+      "knowledge_avec_segment_non_reconnu": 90,
+      "knowledge_segments_ambigus": 62,
+      "knowledge_avec_segment_ambigu": 62,
+      "sources_sans_concept": 41,
+      "sources_citees": 119,
+      "extraits_sans_concept": 108,
+      "extraits_lies_connaissance_ou_fiche": 115
+    }
+  },
+  "regle_preuve": "preuve non prérequis (Max, 2026-12-21) : connaissance sans preuve localisée validée telle quelle, signalement besoin de sourcer / preuve à rattacher porté dans la connaissance ; checking non bloquant, ni dérogation ni contournement",
+  "decision_fiches": "Fiches validées : 118",
+  "spec_david_pocket": "v0.18 chapitre 6",
+  "compiled_at": "2026-12-26T17:06:36+01:00",
+  "published_at": "2026-12-26T17:06:36+01:00",
+  "statut": "PUBLIÉ — v1.11.0",
+  "source": "Release de référence vérifiée + instantané du registre et maîtres des nouveaux objets validés",
+  "counts": {
+    "concepts": 225,
+    "knowledge": 201,
+    "relations": 221,
+    "fiches": 118,
+    "sources": 151,
+    "extraits_registre": 941,
+    "competences": 16,
+    "index_terms": 1882,
+    "knowledge_active_sans_preuve_localisee_signalees": 29,
+    "knowledge_sans_preuve_localisee_signalees": 71,
+    "fiches_valide": 118,
+    "fiches_vrai_faux": 90,
+    "fiches_a_valider": 0,
+    "extraits_index": 941,
+    "orphelins": {
+      "knowledge_sans_concept": 0,
+      "knowledge_segments_non_reconnus": 106,
+      "knowledge_avec_segment_non_reconnu": 90,
+      "knowledge_segments_ambigus": 62,
+      "knowledge_avec_segment_ambigu": 62,
+      "sources_sans_concept": 41,
+      "sources_citees": 119,
+      "extraits_sans_concept": 108,
+      "extraits_lies_connaissance_ou_fiche": 115
+    },
+    "extraits_valides": 940,
+    "extraits_a_valider": 1,
+    "sources_actives": 151,
+    "fiches_registre_validees": 118,
+    "knowledge_assertions_manquantes": 75
+  },
+  "sha256": "af7e11d86447f04c2b48c87e4d8c362238da82139c0cdd536a5150812dfd5821",
+  "sha256_scope": "contenu hors manifeste, JSON canonique trié compact",
+  "release_proposee": "v1.11.0",
+  "checkings": {
+    "bloquants_en_echec": 0,
+    "non_bloquants_en_echec": 8
+  },
+  "release": "v1.11.0",
+  "release_url": "https://github.com/maximatique/CharlyNE/tree/main/releases/v1.11.0",
+  "manifest_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/manifest.json",
+  "kb_core_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/kb-core.json",
+  "pointeur_latest": true,
+  "latest_release": "v1.11.0",
+  "latest_mis_a_jour_le": "2026-12-26",
+  "regle_latest": "URL stable de connexion pour les IA et David Pocket : lire ce manifeste en premier, vérifier version et empreinte SHA-256, ne basculer que si la version est plus récente que celle en service. Chaque nouvelle release met à jour releases/latest/ dans le même geste de publication ; checking bloquant si latest ne désigne pas la release publiée. Les dossiers versionnés releases/vX.Y.Z/ restent l'historique immuable.",
+  "manifest_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/manifest.json",
+  "kb_core_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/kb-core.json",
+  "urls_stables": {
+    "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/manifest.json",
+    "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/kb-core.json",
+    "kb_core_jsonl": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/kb-core.jsonl",
+    "schema": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/schema.json",
+    "checkings": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/checkings.json",
+    "rapport_compilation": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/rapport-compilation.md",
+    "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/RELEASE.md"
+  },
+  "urls_versionnees": {
+    "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/manifest.json",
+    "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/kb-core.json",
+    "kb_core_jsonl": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/kb-core.jsonl",
+    "schema": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/schema.json",
+    "checkings": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/checkings.json",
+    "rapport_compilation": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/rapport-compilation.md",
+    "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/RELEASE.md"
+  },
+  "scope_excluded_new_candidates": {
+    "Sources": 0,
+    "Extraits": 0,
+    "Connaissances": 6,
+    "Fiches transverses": 0
+  },
+  "scope_note": "Rapprochements documentaires sur 28 extraits : 24 référencés aux connaissances/fiches existantes, 6 connaissances candidates non publiées. Aucun nouvel énoncé factuel ni changement de statut historique."
+}

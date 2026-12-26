@@ -1,6 +1,6 @@
 {
   "manifest": {
-    "kb_version": "0.5.0-rc9",
+    "kb_version": "0.5.0-rc10",
     "schema_version": "2.1",
     "fiche_model_version": "fiche-type-programme + vrai-faux schéma 2.1",
     "spec_charlykb": "v1.8.1 (26 décembre 2026)",
@@ -34,15 +34,15 @@
         "sources_sans_concept": 41,
         "sources_citees": 119,
         "extraits_sans_concept": 108,
-        "extraits_lies_connaissance_ou_fiche": 91
+        "extraits_lies_connaissance_ou_fiche": 115
       }
     },
     "regle_preuve": "preuve non prérequis (Max, 2026-12-21) : connaissance sans preuve localisée validée telle quelle, signalement besoin de sourcer / preuve à rattacher porté dans la connaissance ; checking non bloquant, ni dérogation ni contournement",
     "decision_fiches": "Fiches validées : 118",
     "spec_david_pocket": "v0.18 chapitre 6",
-    "compiled_at": "2026-12-26T16:24:00+01:00",
-    "published_at": "2026-12-26T16:25:00+01:00",
-    "statut": "PUBLIÉ — v1.10.0",
+    "compiled_at": "2026-12-26T17:06:36+01:00",
+    "published_at": "2026-12-26T17:06:36+01:00",
+    "statut": "PUBLIÉ — v1.11.0",
     "source": "Release de référence vérifiée + instantané du registre et maîtres des nouveaux objets validés",
     "counts": {
       "concepts": 225,
@@ -68,7 +68,7 @@
         "sources_sans_concept": 41,
         "sources_citees": 119,
         "extraits_sans_concept": 108,
-        "extraits_lies_connaissance_ou_fiche": 91
+        "extraits_lies_connaissance_ou_fiche": 115
       },
       "extraits_valides": 940,
       "extraits_a_valider": 1,
@@ -76,23 +76,23 @@
       "fiches_registre_validees": 118,
       "knowledge_assertions_manquantes": 75
     },
-    "sha256": "5d022721c0963e3a0bab837da6b2ead118da2117376fa6b8149e9eb2b09925eb",
+    "sha256": "af7e11d86447f04c2b48c87e4d8c362238da82139c0cdd536a5150812dfd5821",
     "sha256_scope": "contenu hors manifeste, JSON canonique trié compact",
-    "release_proposee": "v1.10.0",
+    "release_proposee": "v1.11.0",
     "checkings": {
       "bloquants_en_echec": 0,
-      "non_bloquants_en_echec": 7
+      "non_bloquants_en_echec": 8
     },
-    "release": "v1.10.0",
-    "release_url": "https://github.com/maximatique/CharlyNE/tree/main/releases/v1.10.0",
+    "release": "v1.11.0",
+    "release_url": "https://github.com/maximatique/CharlyNE/tree/main/releases/v1.11.0",
     "manifest_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/manifest.json",
     "kb_core_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/kb-core.json",
     "pointeur_latest": true,
-    "latest_release": "v1.10.0",
+    "latest_release": "v1.11.0",
     "latest_mis_a_jour_le": "2026-12-26",
     "regle_latest": "URL stable de connexion pour les IA et David Pocket : lire ce manifeste en premier, vérifier version et empreinte SHA-256, ne basculer que si la version est plus récente que celle en service. Chaque nouvelle release met à jour releases/latest/ dans le même geste de publication ; checking bloquant si latest ne désigne pas la release publiée. Les dossiers versionnés releases/vX.Y.Z/ restent l'historique immuable.",
-    "manifest_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/manifest.json",
-    "kb_core_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/kb-core.json",
+    "manifest_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/manifest.json",
+    "kb_core_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/kb-core.json",
     "urls_stables": {
       "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/manifest.json",
       "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/kb-core.json",
@@ -103,21 +103,21 @@
       "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/RELEASE.md"
     },
     "urls_versionnees": {
-      "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/manifest.json",
-      "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/kb-core.json",
-      "kb_core_jsonl": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/kb-core.jsonl",
-      "schema": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/schema.json",
-      "checkings": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/checkings.json",
-      "rapport_compilation": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/rapport-compilation.md",
-      "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/RELEASE.md"
+      "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/manifest.json",
+      "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/kb-core.json",
+      "kb_core_jsonl": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/kb-core.jsonl",
+      "schema": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/schema.json",
+      "checkings": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/checkings.json",
+      "rapport_compilation": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/rapport-compilation.md",
+      "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.11.0/RELEASE.md"
     },
     "scope_excluded_new_candidates": {
       "Sources": 0,
       "Extraits": 0,
-      "Connaissances": 0,
+      "Connaissances": 6,
       "Fiches transverses": 0
     },
-    "scope_note": "Compilation incrémentale : 35 extraits validés et vérifiés intégralement, 1 source, 1 connaissance et 1 fiche statistique ; 4 références documentaires vidéo sur connaissances et fiches existantes, sans promotion ni modification des assertions. Contrôles historiques hérités de v1.9.0. Manques explicites : audio DLIVE et affirmations non corroborés, classeur Insee 1960–2025 non récupéré."
+    "scope_note": "Rapprochements documentaires sur 28 extraits : 24 référencés aux connaissances/fiches existantes, 6 connaissances candidates non publiées. Aucun nouvel énoncé factuel ni changement de statut historique."
   },
   "concepts": [
     {
@@ -3517,7 +3517,31 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002829000",
+          "locator": "00:47:09–00:48:13 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2829s",
+          "sha256": "42d121540aedf6b8558bfd11cf5488081ec88e814d87ecc289980949d0f99352",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Réponse de l’intéressé sur une pratique municipale ; aucune conclusion factuelle ni verdict indépendant."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-003624000",
+          "locator": "01:00:24–01:05:12 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3624s",
+          "sha256": "35b2c0ebdda328f9746ec167483da1a4c0b658bbe2676183e3393f98565927bb",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Bilan municipal revendiqué ; montants et périmètre de dette non vérifiés."
+        }
+      ]
     },
     {
       "id": "NE-DL-005",
@@ -3765,7 +3789,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002317000",
+          "locator": "00:38:37–00:40:07 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2317s",
+          "sha256": "22e3e1e46772bbb921380183c7879f9bfb22780b6a1f164282e5884221d88373",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Déclaration d’indépendance de la démarche présidentielle ; ne tranche pas une alliance future."
+        }
+      ]
     },
     {
       "id": "NE-ID-006",
@@ -4021,7 +4058,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-000198000",
+          "locator": "00:03:18–00:10:34 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=198s",
+          "sha256": "35c48e8a5a15250c684ccb3a2b517defaa3d9cfabaca05a81faac717940e5544",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Effectifs déclarés à une autre date ; chiffres ASR ni corroborés ni substitués au repère historique."
+        }
+      ]
     },
     {
       "id": "NE-ID-001",
@@ -4268,7 +4318,31 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-000005000",
+          "locator": "00:00:05–00:03:11 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=5s",
+          "sha256": "93f6091016fbbe7e663c198e6298ee0238de553a057625146bf2f348b4c6f830",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Finalités générales exposées dans le direct ; chiffres d’adhésion non vérifiés."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001286000",
+          "locator": "00:21:26–00:22:58 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1286s",
+          "sha256": "75b65d5521801de54eccd7605180b790372753c25a3257112af4fbbd23218527",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Finalités et diagnostic déclarés ; données de sécurité, économie et éducation à corroborer."
+        }
+      ]
     },
     {
       "id": "CHARLY-METH-010",
@@ -5217,7 +5291,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002194000",
+          "locator": "00:36:34–00:38:28 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2194s",
+          "sha256": "e06b1edd73ca52e0059fc05e4eab881c839e7303d7dceb5211863e5d9b8d7762",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Simplification et distorsions de concurrence évoquées ; comparaisons non corroborées."
+        }
+      ]
     },
     {
       "id": "NE-DOC-011",
@@ -6336,7 +6423,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-003399000",
+          "locator": "00:56:39–01:00:22 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3399s",
+          "sha256": "829d571a022577d3213ead6376b8f49d9df2b7f76a911aa4f08e0810b9d63b77",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Fiscalité résidentielle évoquée ; modalités précises proposées en connaissance candidate, chiffres fiscaux à arbitrer."
+        }
+      ]
     },
     {
       "id": "NE-DEF-001",
@@ -7453,7 +7553,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-000735000",
+          "locator": "00:12:15–00:12:56 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=735s",
+          "sha256": "1f98950c73e65bb145bd7a3d412338215a15da37772c927fdec11229bd441c75",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Présentation d’une réduction parallèle des aides et prélèvements des entreprises."
+        }
+      ]
     },
     {
       "id": "NE-EDU-001",
@@ -7803,7 +7916,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001386000",
+          "locator": "00:23:06–00:24:19 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1386s",
+          "sha256": "d99efc855f00555ae964dec2c1b369f5361a0a027c65c662ad559875028da299",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Liberté de choix et financement des établissements évoqués."
+        }
+      ]
     },
     {
       "id": "NE-EDU-002",
@@ -9030,7 +9156,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-004542000",
+          "locator": "01:15:42–01:18:02 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4542s",
+          "sha256": "5358d809a412beb5a194d41b36f211f71e783786d3307df103df426be21a9cfa",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Économies et audiovisuel public évoqués ; montants et calendrier non corroborés."
+        }
+      ]
     },
     {
       "id": "NE-FIN-003",
@@ -9191,7 +9330,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-003916000",
+          "locator": "01:05:16–01:07:51 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3916s",
+          "sha256": "229e65ef7bd4f468e1e2e4948c774c267dc11eac09dffc61e2857e84f27b6139",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Position exprimée contre l’annulation de dette et sur réduction du déficit ; pas de preuve économique indépendante."
+        }
+      ]
     },
     {
       "id": "NE-FIN-004",
@@ -9745,7 +9897,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002417000",
+          "locator": "00:40:17–00:41:40 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2417s",
+          "sha256": "da3700d4ec4e26809ae9a58a3b3b352c47d4c4c696fb0c3326067ea83a6a33a0",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Référendum et révision constitutionnelle évoqués ; modalités et légalité à vérifier."
+        }
+      ]
     },
     {
       "id": "NE-IMM-003",
@@ -9926,7 +10091,42 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-000639000",
+          "locator": "00:10:39–00:11:03 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=639s",
+          "sha256": "57e74e43471bfe8775b0d05524cdd9d3da9f79a7926cb3029ceb4c499a3cedaf",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Expérience des élus locaux et cumul évoqués comme piste ; dispositif non arrêté."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001256000",
+          "locator": "00:20:56–00:21:19 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1256s",
+          "sha256": "b753b1830b2cb7bac75777763b1fcea9b701af6ab78f385a42b4601718a549b0",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Réduction du nombre de parlementaires évoquée comme piste sans nombre défini."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001467000",
+          "locator": "00:24:27–00:24:40 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1467s",
+          "sha256": "ef772762b00cadf92fb8292ed0865366f4e39822133d653d26288be321af99e1",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Septennat renouvelable évoqué et responsabilité présidentielle ; pas de texte institutionnel arrêté."
+        }
+      ]
     },
     {
       "id": "NE-INST-002",
@@ -10129,7 +10329,31 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002417000",
+          "locator": "00:40:17–00:41:40 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2417s",
+          "sha256": "da3700d4ec4e26809ae9a58a3b3b352c47d4c4c696fb0c3326067ea83a6a33a0",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Référendum et révision constitutionnelle évoqués ; modalités et légalité à vérifier."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-004168000",
+          "locator": "01:09:28–01:11:45 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4168s",
+          "sha256": "712934e0aba100e3b904307927d3b06e71c883da6c6e0c06d9dfb59672365b2d",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Dissolution et référendums envisagés ; interprétation constitutionnelle et précédents historiques non vérifiés."
+        }
+      ]
     },
     {
       "id": "NE-INT-001",
@@ -12012,7 +12236,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001177000",
+          "locator": "00:19:37–00:20:50 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1177s",
+          "sha256": "6e17373c9654959da461db99c79c8fcaa2df56cc1cfb931b56a39bcea83f2a5c",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Autonomie sanitaire et prévention évoquées ; ratios d’économies non vérifiés."
+        }
+      ]
     },
     {
       "id": "NE-SEC-001",
@@ -12551,7 +12788,42 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-000866000",
+          "locator": "00:14:26–00:17:51 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=866s",
+          "sha256": "d92a9b68ab601d3e604c1904fd1d77a1088ba8c9a0da6869c04514ab664d5e3d",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Réforme évoquée de la couverture et du double guichet ; modalités à préciser."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001078000",
+          "locator": "00:17:58–00:19:29 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1078s",
+          "sha256": "c9efdaf286d3a1ca86bd9c57e356568214b56b10f4e93db2cfefa2255404c6b4",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Couverture universelle et gestion évoquées ; économies déclarées non corroborées."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-003179000",
+          "locator": "00:52:59–00:55:11 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3179s",
+          "sha256": "dfd5f0dcb36cae9ce49418ff09a8f706d952a36e70182509c5da59e10ab2e4dd",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Maintien possible dans l’assurance maladie évoqué ; conditions à préciser."
+        }
+      ]
     },
     {
       "id": "NE-ARG-008",
@@ -13144,7 +13416,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002505000",
+          "locator": "00:41:45–00:42:58 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2505s",
+          "sha256": "9543e9f3f6b0564ed36dabaab7403149165042391a6f3e21a1e004e41be23a90",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Échanges régionaux ultramarins et adaptation locale évoqués ; effet sur les prix non démontré."
+        }
+      ]
     },
     {
       "id": "NE-ARG-009",
@@ -13808,7 +14093,20 @@
       ],
       "preuve_statut": "besoin_de_sourcer",
       "preuve_a_rattacher": true,
-      "signalement_preuve": "besoin de sourcer / preuve à rattacher"
+      "signalement_preuve": "besoin de sourcer / preuve à rattacher",
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002731000",
+          "locator": "00:45:31–00:47:01 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2731s",
+          "sha256": "d6bf1f1e2a22d2821228f3bb635083730c67e0cadd85df0bfc021ad5413a420b",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Annonce d’un travail dédié au handicap, notamment en milieu scolaire ; pas de dispositif national complet."
+        }
+      ]
     },
     {
       "id": "NE-FAQ-004",
@@ -16872,7 +17170,20 @@
       ],
       "preuve_statut": "besoin_de_sourcer",
       "preuve_a_rattacher": true,
-      "signalement_preuve": "besoin de sourcer / preuve à rattacher"
+      "signalement_preuve": "besoin de sourcer / preuve à rattacher",
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-000671000",
+          "locator": "00:11:11–00:12:08 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=671s",
+          "sha256": "87d76fbad046f644a86725b5a4637c7b14668e3cecb80fa5ca0cdc7c4a455bfd",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Calendrier annoncé de présentations thématiques ; distinct d’un chiffrage publié."
+        }
+      ]
     },
     {
       "id": "NE-FIN-005",
@@ -19541,6 +19852,28 @@
           "statut": "VALIDE",
           "audio_verifie": false,
           "portee": "Déclaration attribuée dans la transcription automatique ; pas une preuve indépendante ni une citation vérifiée."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001386000",
+          "locator": "00:23:06–00:24:19 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1386s",
+          "sha256": "d99efc855f00555ae964dec2c1b369f5361a0a027c65c662ad559875028da299",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Liberté de choix et financement des établissements évoqués."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002731000",
+          "locator": "00:45:31–00:47:01 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2731s",
+          "sha256": "d6bf1f1e2a22d2821228f3bb635083730c67e0cadd85df0bfc021ad5413a420b",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Annonce d’un travail dédié au handicap, notamment en milieu scolaire ; pas de dispositif national complet."
         }
       ]
     },
@@ -19765,6 +20098,41 @@
         "FT-ETAT-001",
         "FT-ECO-002",
         "FT-EDU-001"
+      ],
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-000671000",
+          "locator": "00:11:11–00:12:08 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=671s",
+          "sha256": "87d76fbad046f644a86725b5a4637c7b14668e3cecb80fa5ca0cdc7c4a455bfd",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Calendrier annoncé de présentations thématiques ; distinct d’un chiffrage publié."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-003916000",
+          "locator": "01:05:16–01:07:51 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3916s",
+          "sha256": "229e65ef7bd4f468e1e2e4948c774c267dc11eac09dffc61e2857e84f27b6139",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Position exprimée contre l’annulation de dette et sur réduction du déficit ; pas de preuve économique indépendante."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-004542000",
+          "locator": "01:15:42–01:18:02 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4542s",
+          "sha256": "5358d809a412beb5a194d41b36f211f71e783786d3307df103df426be21a9cfa",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Économies et audiovisuel public évoqués ; montants et calendrier non corroborés."
+        }
       ]
     },
     {
@@ -20181,6 +20549,52 @@
       "related": [
         "FT-DEC-001",
         "FT-ETAT-001"
+      ],
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-000866000",
+          "locator": "00:14:26–00:17:51 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=866s",
+          "sha256": "d92a9b68ab601d3e604c1904fd1d77a1088ba8c9a0da6869c04514ab664d5e3d",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Réforme évoquée de la couverture et du double guichet ; modalités à préciser."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001078000",
+          "locator": "00:17:58–00:19:29 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1078s",
+          "sha256": "c9efdaf286d3a1ca86bd9c57e356568214b56b10f4e93db2cfefa2255404c6b4",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Couverture universelle et gestion évoquées ; économies déclarées non corroborées."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001177000",
+          "locator": "00:19:37–00:20:50 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1177s",
+          "sha256": "6e17373c9654959da461db99c79c8fcaa2df56cc1cfb931b56a39bcea83f2a5c",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Autonomie sanitaire et prévention évoquées ; ratios d’économies non vérifiés."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-003179000",
+          "locator": "00:52:59–00:55:11 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3179s",
+          "sha256": "dfd5f0dcb36cae9ce49418ff09a8f706d952a36e70182509c5da59e10ab2e4dd",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Maintien possible dans l’assurance maladie évoqué ; conditions à préciser."
+        }
       ]
     },
     {
@@ -20377,6 +20791,19 @@
       ],
       "related": [
         "FT-ETAT-001"
+      ],
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002194000",
+          "locator": "00:36:34–00:38:28 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2194s",
+          "sha256": "e06b1edd73ca52e0059fc05e4eab881c839e7303d7dceb5211863e5d9b8d7762",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Simplification et distorsions de concurrence évoquées ; comparaisons non corroborées."
+        }
       ]
     },
     {
@@ -20560,6 +20987,30 @@
       "related": [
         "FT-ETAT-001",
         "FT-SAN-001"
+      ],
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002505000",
+          "locator": "00:41:45–00:42:58 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2505s",
+          "sha256": "9543e9f3f6b0564ed36dabaab7403149165042391a6f3e21a1e004e41be23a90",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Échanges régionaux ultramarins et adaptation locale évoqués ; effet sur les prix non démontré."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-003399000",
+          "locator": "00:56:39–01:00:22 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3399s",
+          "sha256": "829d571a022577d3213ead6376b8f49d9df2b7f76a911aa4f08e0810b9d63b77",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Fiscalité résidentielle évoquée ; modalités précises proposées en connaissance candidate, chiffres fiscaux à arbitrer."
+        }
       ]
     },
     {
@@ -20939,6 +21390,19 @@
       ],
       "related": [
         "FT-SEC-001"
+      ],
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002417000",
+          "locator": "00:40:17–00:41:40 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2417s",
+          "sha256": "da3700d4ec4e26809ae9a58a3b3b352c47d4c4c696fb0c3326067ea83a6a33a0",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Référendum et révision constitutionnelle évoqués ; modalités et légalité à vérifier."
+        }
       ]
     },
     {
@@ -21139,6 +21603,17 @@
           "statut": "VALIDE",
           "audio_verifie": false,
           "portee": "Déclaration attribuée dans la transcription automatique ; pas une preuve indépendante ni une citation vérifiée."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-000735000",
+          "locator": "00:12:15–00:12:56 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=735s",
+          "sha256": "1f98950c73e65bb145bd7a3d412338215a15da37772c927fdec11229bd441c75",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Présentation d’une réduction parallèle des aides et prélèvements des entreprises."
         }
       ]
     },
@@ -21642,6 +22117,41 @@
         "FT-DL-001",
         "FT-SOU-001",
         "FT-EDU-001"
+      ],
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-000005000",
+          "locator": "00:00:05–00:03:11 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=5s",
+          "sha256": "93f6091016fbbe7e663c198e6298ee0238de553a057625146bf2f348b4c6f830",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Finalités générales exposées dans le direct ; chiffres d’adhésion non vérifiés."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-000198000",
+          "locator": "00:03:18–00:10:34 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=198s",
+          "sha256": "35c48e8a5a15250c684ccb3a2b517defaa3d9cfabaca05a81faac717940e5544",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Effectifs déclarés à une autre date ; chiffres ASR ni corroborés ni substitués au repère historique."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001286000",
+          "locator": "00:21:26–00:22:58 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1286s",
+          "sha256": "75b65d5521801de54eccd7605180b790372753c25a3257112af4fbbd23218527",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Finalités et diagnostic déclarés ; données de sécurité, économie et éducation à corroborer."
+        }
       ]
     },
     {
@@ -21838,6 +22348,41 @@
         "FT-DOC-001",
         "FT-SOU-001",
         "FT-ETAT-001"
+      ],
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002317000",
+          "locator": "00:38:37–00:40:07 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2317s",
+          "sha256": "22e3e1e46772bbb921380183c7879f9bfb22780b6a1f164282e5884221d88373",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Déclaration d’indépendance de la démarche présidentielle ; ne tranche pas une alliance future."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002829000",
+          "locator": "00:47:09–00:48:13 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2829s",
+          "sha256": "42d121540aedf6b8558bfd11cf5488081ec88e814d87ecc289980949d0f99352",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Réponse de l’intéressé sur une pratique municipale ; aucune conclusion factuelle ni verdict indépendant."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-003624000",
+          "locator": "01:00:24–01:05:12 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3624s",
+          "sha256": "35b2c0ebdda328f9746ec167483da1a4c0b658bbe2676183e3393f98565927bb",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Bilan municipal revendiqué ; montants et périmètre de dette non vérifiés."
+        }
       ]
     },
     {
@@ -22819,6 +23364,63 @@
         "FT-ETAT-001",
         "FT-DEF-001",
         "FT-FAQ-001"
+      ],
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-000639000",
+          "locator": "00:10:39–00:11:03 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=639s",
+          "sha256": "57e74e43471bfe8775b0d05524cdd9d3da9f79a7926cb3029ceb4c499a3cedaf",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Expérience des élus locaux et cumul évoqués comme piste ; dispositif non arrêté."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001256000",
+          "locator": "00:20:56–00:21:19 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1256s",
+          "sha256": "b753b1830b2cb7bac75777763b1fcea9b701af6ab78f385a42b4601718a549b0",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Réduction du nombre de parlementaires évoquée comme piste sans nombre défini."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001467000",
+          "locator": "00:24:27–00:24:40 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1467s",
+          "sha256": "ef772762b00cadf92fb8292ed0865366f4e39822133d653d26288be321af99e1",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Septennat renouvelable évoqué et responsabilité présidentielle ; pas de texte institutionnel arrêté."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-002417000",
+          "locator": "00:40:17–00:41:40 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2417s",
+          "sha256": "da3700d4ec4e26809ae9a58a3b3b352c47d4c4c696fb0c3326067ea83a6a33a0",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Référendum et révision constitutionnelle évoqués ; modalités et légalité à vérifier."
+        },
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-004168000",
+          "locator": "01:09:28–01:11:45 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4168s",
+          "sha256": "712934e0aba100e3b904307927d3b06e71c883da6c6e0c06d9dfb59672365b2d",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Transcription automatique non vérifiée à l’audio. Dissolution et référendums envisagés ; interprétation constitutionnelle et précédents historiques non vérifiés."
+        }
       ]
     },
     {
@@ -52937,8 +53539,12 @@
       "concepts": [
         "LEX-T-presidentielle-2027"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-ID-002"
+      ],
+      "fiches": [
+        "FT-DOC-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -52956,8 +53562,12 @@
       "concepts": [
         "LEX-T-presidentielle-2027"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-ID-007"
+      ],
+      "fiches": [
+        "FT-DOC-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -52975,8 +53585,12 @@
       "concepts": [
         "LEX-T-institutions-loi-et-parlement"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-INST-001"
+      ],
+      "fiches": [
+        "FT-INST-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -52994,8 +53608,12 @@
       "concepts": [
         "LEX-T-finances-publiques"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "PROP-GEO-008"
+      ],
+      "fiches": [
+        "FT-ECO-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53014,8 +53632,12 @@
         "LEX-T-economie-fiscalite-de-production",
         "LEX-T-economie-fiscalite"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-ECO-006"
+      ],
+      "fiches": [
+        "FT-ECO-002"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53034,8 +53656,12 @@
         "LEX-T-sante",
         "PROG-NE27-A2-02"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-SAN-006"
+      ],
+      "fiches": [
+        "FT-SAN-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53054,8 +53680,12 @@
         "LEX-T-sante",
         "PROG-NE27-A2-02"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-SAN-006"
+      ],
+      "fiches": [
+        "FT-SAN-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53073,8 +53703,12 @@
       "concepts": [
         "LEX-T-sante"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-SAN-005"
+      ],
+      "fiches": [
+        "FT-SAN-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53092,8 +53726,12 @@
       "concepts": [
         "LEX-T-institutions-loi-et-parlement"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-INST-001"
+      ],
+      "fiches": [
+        "FT-INST-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53111,8 +53749,12 @@
       "concepts": [
         "LEX-T-finances-publiques"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-ID-002"
+      ],
+      "fiches": [
+        "FT-DOC-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53130,8 +53772,12 @@
       "concepts": [
         "LEX-T-education"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-EDU-001"
+      ],
+      "fiches": [
+        "FT-EDU-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53149,8 +53795,12 @@
       "concepts": [
         "LEX-T-institutions"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-INST-001"
+      ],
+      "fiches": [
+        "FT-INST-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53192,8 +53842,12 @@
       "concepts": [
         "LEX-T-agriculture"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-AGR-006"
+      ],
+      "fiches": [
+        "FT-AGR-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53211,8 +53865,12 @@
       "concepts": [
         "LEX-T-presidentielle-2027"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-DL-003"
+      ],
+      "fiches": [
+        "FT-DL-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53231,8 +53889,14 @@
         "LEX-T-institutions-referendum",
         "LEX-T-immigration"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-INST-003",
+        "NE-IMM-002"
+      ],
+      "fiches": [
+        "FT-INST-001",
+        "FT-IMM-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53250,8 +53914,12 @@
       "concepts": [
         "LEX-D-INSTIT"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-OM-001"
+      ],
+      "fiches": [
+        "FT-DEC-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53288,8 +53956,12 @@
       "concepts": [
         "PROG-NE27-A2-02"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-SOC-002"
+      ],
+      "fiches": [
+        "FT-EDU-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53307,8 +53979,12 @@
       "concepts": [
         "LEX-T-sante"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-DL-004"
+      ],
+      "fiches": [
+        "FT-DL-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53346,8 +54022,12 @@
         "LEX-T-sante",
         "PROG-NE27-A2-02"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-SAN-006"
+      ],
+      "fiches": [
+        "FT-SAN-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53389,8 +54069,12 @@
         "LEX-T-economie-fiscalite",
         "LEX-T-logement"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-DEC-004"
+      ],
+      "fiches": [
+        "FT-DEC-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53409,8 +54093,12 @@
         "LEX-T-finances-publiques-deficit-et-dette",
         "LEX-D-INSTIT"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-DL-004"
+      ],
+      "fiches": [
+        "FT-DL-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53428,8 +54116,12 @@
       "concepts": [
         "LEX-T-finances-publiques-deficit-et-dette"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-FIN-001"
+      ],
+      "fiches": [
+        "FT-ECO-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53468,8 +54160,12 @@
         "LEX-T-institutions-loi-et-parlement",
         "LEX-T-institutions-referendum"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-INST-003"
+      ],
+      "fiches": [
+        "FT-INST-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {
@@ -53510,8 +54206,12 @@
       "concepts": [
         "LEX-T-finances-publiques"
       ],
-      "knowledge": [],
-      "fiches": [],
+      "knowledge": [
+        "NE-FIN-002"
+      ],
+      "fiches": [
+        "FT-ECO-001"
+      ],
       "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
     },
     {

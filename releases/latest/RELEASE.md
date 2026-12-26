@@ -1,7 +1,7 @@
-# CharlyKB v1.10.0
+# CharlyKB v1.11.0
 
-- 35 extraits ajoutés à l’index (3 Insee, 32 DLIVE), 940 extraits valides sur 941.
-- 151 sources, 201 connaissances, 118 fiches, 90 Défis.
-- Nouveau repère statistique Insee (2025 provisoire) et fiche Chiffres clés.
-- Quatre rapprochements documentaires DLIVE avec connaissances et fiches existantes : aucune affirmation ni citation audio nouvellement certifiée.
-- Schéma 2.1 ; version logique 0.5.0-rc9 ; SHA-256 vérifié. Source et historique conservés ; un extrait Bayeux en attente.
+- 28 extraits DLIVE revus, 24 nouvellement rattachés aux connaissances et fiches publiées.
+- 18 connaissances et 10 fiches enrichies de références contextuelles, sans modification de fond.
+- Six propositions consignées dans le registre, hors publication tant qu’elles ne sont pas validées ; quatre extraits restent sans cible publiée.
+- 151 sources, 941 extraits dont 940 valides, 201 connaissances et 118 fiches publiées.
+- Audio et chiffres de la transcription non corroborés ; schéma 2.1, aucune promotion automatique.

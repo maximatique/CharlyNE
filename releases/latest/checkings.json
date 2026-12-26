@@ -5,7 +5,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Base publiée concordante : Sources",
@@ -13,7 +13,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Base publiée concordante : Extraits",
@@ -21,7 +21,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Base publiée concordante : Connaissances",
@@ -29,7 +29,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Base publiée concordante : Fiches transverses",
@@ -37,7 +37,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Relations : clés identiques au registre",
@@ -45,7 +45,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Ontologie : parents valides et acycliques",
@@ -53,7 +53,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Titres des fiches historiques : divergences documentées",
@@ -61,7 +61,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Nouveaux extraits : texte, SHA-256, longueur, source, horodatage et concepts",
@@ -69,7 +69,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Nouvelles connaissances : maître, registre, assertions, statut et preuves localisées",
@@ -77,7 +77,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Rapprochements vidéo : références documentaires distinctes des preuves ; statut et texte historiques conservés",
@@ -85,7 +85,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Fiches nouvelles : maîtres, statuts, concepts et verdicts concordants",
@@ -93,7 +93,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Périmètre validé : tous les nouveaux objets admissibles inclus",
@@ -101,7 +101,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "JSON Schema 2.1",
@@ -109,7 +109,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "concepts : IDs uniques",
@@ -117,7 +117,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "knowledge : IDs uniques",
@@ -125,7 +125,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "sources : IDs uniques",
@@ -133,7 +133,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "extraits : IDs uniques",
@@ -141,7 +141,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "fiches : IDs uniques",
@@ -149,7 +149,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "FT-ECO-003 : aucun identifiant de référence absent",
@@ -157,7 +157,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "Index : références existantes",
@@ -165,7 +165,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": ""
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; "
   },
   {
     "checking": "FT-VF-041 : aucun identifiant de référence absent",
@@ -173,7 +173,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-042 : aucun identifiant de référence absent",
@@ -181,7 +181,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-043 : aucun identifiant de référence absent",
@@ -189,7 +189,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-044 : aucun identifiant de référence absent",
@@ -197,7 +197,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-045 : aucun identifiant de référence absent",
@@ -205,7 +205,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-046 : aucun identifiant de référence absent",
@@ -213,7 +213,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-047 : aucun identifiant de référence absent",
@@ -221,7 +221,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-048 : aucun identifiant de référence absent",
@@ -229,7 +229,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-049 : aucun identifiant de référence absent",
@@ -237,7 +237,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-050 : aucun identifiant de référence absent",
@@ -245,7 +245,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-051 : aucun identifiant de référence absent",
@@ -253,7 +253,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-052 : aucun identifiant de référence absent",
@@ -261,7 +261,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-053 : aucun identifiant de référence absent",
@@ -269,7 +269,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-054 : aucun identifiant de référence absent",
@@ -277,7 +277,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-055 : aucun identifiant de référence absent",
@@ -285,7 +285,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-056 : aucun identifiant de référence absent",
@@ -293,7 +293,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-057 : aucun identifiant de référence absent",
@@ -301,7 +301,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-058 : aucun identifiant de référence absent",
@@ -309,7 +309,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-059 : aucun identifiant de référence absent",
@@ -317,7 +317,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-060 : aucun identifiant de référence absent",
@@ -325,7 +325,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-061 : aucun identifiant de référence absent",
@@ -333,7 +333,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-062 : aucun identifiant de référence absent",
@@ -341,7 +341,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-063 : aucun identifiant de référence absent",
@@ -349,7 +349,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-064 : aucun identifiant de référence absent",
@@ -357,7 +357,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-065 : aucun identifiant de référence absent",
@@ -365,7 +365,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-066 : aucun identifiant de référence absent",
@@ -373,7 +373,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-067 : aucun identifiant de référence absent",
@@ -381,7 +381,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-068 : aucun identifiant de référence absent",
@@ -389,7 +389,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-069 : aucun identifiant de référence absent",
@@ -397,7 +397,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-070 : aucun identifiant de référence absent",
@@ -405,7 +405,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-071 : aucun identifiant de référence absent",
@@ -413,7 +413,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-072 : aucun identifiant de référence absent",
@@ -421,7 +421,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-073 : aucun identifiant de référence absent",
@@ -429,7 +429,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-074 : aucun identifiant de référence absent",
@@ -437,7 +437,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-075 : aucun identifiant de référence absent",
@@ -445,7 +445,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-076 : aucun identifiant de référence absent",
@@ -453,7 +453,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-077 : aucun identifiant de référence absent",
@@ -461,7 +461,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-078 : aucun identifiant de référence absent",
@@ -469,7 +469,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-079 : aucun identifiant de référence absent",
@@ -477,7 +477,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-080 : aucun identifiant de référence absent",
@@ -485,7 +485,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-081 : aucun identifiant de référence absent",
@@ -493,7 +493,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-082 : aucun identifiant de référence absent",
@@ -501,7 +501,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-083 : aucun identifiant de référence absent",
@@ -509,7 +509,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-084 : aucun identifiant de référence absent",
@@ -517,7 +517,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-085 : aucun identifiant de référence absent",
@@ -525,7 +525,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-086 : aucun identifiant de référence absent",
@@ -533,7 +533,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-087 : aucun identifiant de référence absent",
@@ -541,7 +541,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-088 : aucun identifiant de référence absent",
@@ -549,7 +549,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-089 : aucun identifiant de référence absent",
@@ -557,7 +557,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "FT-VF-090 : aucun identifiant de référence absent",
@@ -565,7 +565,7 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). "
   },
   {
     "checking": "Assertions présentes pour toutes les connaissances",
@@ -584,7 +584,7 @@
       "NE-OBJ-001",
       "NE-FAQ-001"
     ],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). Héritage v1.8.0 (contenu historique conservé) : 12 assertions des fiches KBcore existantes réintégrées sans promotion de statut."
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). Héritage v1.8.0 (contenu historique conservé) : 12 assertions des fiches KBcore existantes réintégrées sans promotion de statut."
   },
   {
     "checking": "Relations : source déclarée",
@@ -603,7 +603,7 @@
       "CHARLY-METH-013 IMPLEMENTS CHARLY-METH-005",
       "CHARLY-METH-014 PART_OF NE-CAL-01"
     ],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). Héritage v1.8.0 (contenu historique conservé) : Relations sans source conservées comme non établies."
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). Héritage v1.8.0 (contenu historique conservé) : Relations sans source conservées comme non établies."
   },
   {
     "checking": "Connaissances ACTIVE : preuve localisée",
@@ -622,7 +622,7 @@
       "CHARLY-METH-008",
       "CHARLY-METH-009"
     ],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). Héritage v1.8.0 (contenu historique conservé) : Preuve non prérequis, signalement conservé."
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). Héritage v1.8.0 (contenu historique conservé) : Preuve non prérequis, signalement conservé."
   },
   {
     "checking": "Rattachement concepts : orphelins signalés",
@@ -641,7 +641,7 @@
       "SRC-FICHE-AINSI-VA-LA-FRANCE-2025",
       "SRC-FAQ-13-RETAILLEAU"
     ],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). Héritage v1.8.0 (contenu historique conservé) : Pas de rattachement inventé. Segments historiques non reconnus/ambigus conservés."
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). Héritage v1.8.0 (contenu historique conservé) : Pas de rattachement inventé. Segments historiques non reconnus/ambigus conservés."
   },
   {
     "checking": "Fichiers des fiches : statut historique distinct du registre",
@@ -660,7 +660,7 @@
       "FT-DL-001",
       "FT-RET-001"
     ],
-    "detail": "Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). Héritage v1.8.0 (contenu historique conservé) : Méta-données des maîtres non modifiées par la compilation."
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Hérité v1.9.0 (contrôle historique non rejoué sur les objets inchangés). Héritage v1.8.0 (contenu historique conservé) : Méta-données des maîtres non modifiées par la compilation."
   },
   {
     "checking": "DLIVE : audio et assertions à corroborer",
@@ -668,7 +668,7 @@
     "verdict": "ÉCHEC",
     "nombre_echecs": 32,
     "exemples": [],
-    "detail": "32 extraits valides quant à la transcription ASR conservée ; vérification audio non réalisée. Les déclarations ne deviennent pas des faits."
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; 32 extraits valides quant à la transcription ASR conservée ; vérification audio non réalisée. Les déclarations ne deviennent pas des faits."
   },
   {
     "checking": "INSEE : périmètre historique",
@@ -676,7 +676,7 @@
     "verdict": "ÉCHEC",
     "nombre_echecs": 1,
     "exemples": [],
-    "detail": "Tableau HTML 2020–2025 vérifié ; classeur 1960–2025 non récupéré."
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Tableau HTML 2020–2025 vérifié ; classeur 1960–2025 non récupéré."
   },
   {
     "checking": "Déterminisme et tests négatifs",
@@ -684,6 +684,72 @@
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Deux productions identiques à paramètres constants ; rejet d’un texte altéré, maître absent, doublon, statut divergent et altération d’un maître historique ; régression v1.9.0 conforme."
+    "detail": "Hérité v1.10.0 (objets historiques inchangés) ; Deux productions identiques à paramètres constants ; rejet d’un texte altéré, maître absent, doublon, statut divergent et altération d’un maître historique ; régression v1.9.0 conforme."
+  },
+  {
+    "checking": "Réconciliation complète du registre",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "Lecture fraîche avant/après ; seuls les champs Sources des connaissances ciblées et six nouvelles lignes Proposition changés."
+  },
+  {
+    "checking": "28 extraits documentaires : intégrité",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "Longueur, SHA-256, localisateur, lien et présence du texte dans la transcription relus."
+  },
+  {
+    "checking": "28 maîtres mis à jour",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "Référence documentaires uniquement ; autres champs et corps identiques. Sauvegardes et readback exact."
+  },
+  {
+    "checking": "Candidats exclus",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "Six maîtres et lignes Proposition relus ; aucun ID candidat dans KB Core."
+  },
+  {
+    "checking": "Rattachements réciproques",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "24 extraits liés à des objets historiques ; références contextuelles réciproques. Aucun statut ni assertion promus."
+  },
+  {
+    "checking": "Déterminisme et rejets",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "Deux compilations identiques ; texte altéré, identifiant absent, maître altéré, candidat manquant, statut divergent et rejouage rejetés."
+  },
+  {
+    "checking": "Contrat et schéma",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": "Schéma 2.1 ; empreinte canonique, références, relations et données historiques conservées."
+  },
+  {
+    "checking": "Titre historique NE-ID-007",
+    "bloquant": false,
+    "verdict": "ÉCHEC",
+    "nombre_echecs": 1,
+    "exemples": [
+      "NE-ID-007"
+    ],
+    "detail": "Maître plus récent et titre historique publié différent ; rattachement contextuel seulement, aucune substitution de titre, effectifs déclarés non corroborés."
   }
 ]
