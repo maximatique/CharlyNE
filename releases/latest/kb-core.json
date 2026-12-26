@@ -1,6 +1,6 @@
 {
   "manifest": {
-    "kb_version": "0.5.0-rc8",
+    "kb_version": "0.5.0-rc9",
     "schema_version": "2.1",
     "fiche_model_version": "fiche-type-programme + vrai-faux schéma 2.1",
     "spec_charlykb": "v1.8.1 (26 décembre 2026)",
@@ -32,33 +32,33 @@
         "knowledge_segments_ambigus": 62,
         "knowledge_avec_segment_ambigu": 62,
         "sources_sans_concept": 41,
-        "sources_citees": 118,
+        "sources_citees": 119,
         "extraits_sans_concept": 108,
-        "extraits_lies_connaissance_ou_fiche": 84
+        "extraits_lies_connaissance_ou_fiche": 91
       }
     },
     "regle_preuve": "preuve non prérequis (Max, 2026-12-21) : connaissance sans preuve localisée validée telle quelle, signalement besoin de sourcer / preuve à rattacher porté dans la connaissance ; checking non bloquant, ni dérogation ni contournement",
-    "decision_fiches": "Fiches validées : 117",
+    "decision_fiches": "Fiches validées : 118",
     "spec_david_pocket": "v0.18 chapitre 6",
-    "compiled_at": "2026-12-26T14:23:00+01:00",
-    "published_at": "2026-12-26T14:23:00+01:00",
-    "statut": "PUBLIÉ — v1.9.0",
+    "compiled_at": "2026-12-26T16:24:00+01:00",
+    "published_at": "2026-12-26T16:25:00+01:00",
+    "statut": "PUBLIÉ — v1.10.0",
     "source": "Release de référence vérifiée + instantané du registre et maîtres des nouveaux objets validés",
     "counts": {
       "concepts": 225,
-      "knowledge": 200,
+      "knowledge": 201,
       "relations": 221,
-      "fiches": 117,
-      "sources": 150,
+      "fiches": 118,
+      "sources": 151,
       "extraits_registre": 941,
       "competences": 16,
-      "index_terms": 1847,
+      "index_terms": 1882,
       "knowledge_active_sans_preuve_localisee_signalees": 29,
       "knowledge_sans_preuve_localisee_signalees": 71,
-      "fiches_valide": 117,
+      "fiches_valide": 118,
       "fiches_vrai_faux": 90,
       "fiches_a_valider": 0,
-      "extraits_index": 906,
+      "extraits_index": 941,
       "orphelins": {
         "knowledge_sans_concept": 0,
         "knowledge_segments_non_reconnus": 106,
@@ -66,33 +66,33 @@
         "knowledge_segments_ambigus": 62,
         "knowledge_avec_segment_ambigu": 62,
         "sources_sans_concept": 41,
-        "sources_citees": 118,
+        "sources_citees": 119,
         "extraits_sans_concept": 108,
-        "extraits_lies_connaissance_ou_fiche": 84
+        "extraits_lies_connaissance_ou_fiche": 91
       },
-      "extraits_valides": 905,
+      "extraits_valides": 940,
       "extraits_a_valider": 1,
-      "sources_actives": 150,
-      "fiches_registre_validees": 117,
+      "sources_actives": 151,
+      "fiches_registre_validees": 118,
       "knowledge_assertions_manquantes": 75
     },
-    "sha256": "c36d75c1e6b0f78daa8ff72efd7600ad8a391ef95d6ddb4fade3f6ac7e8a0074",
+    "sha256": "5d022721c0963e3a0bab837da6b2ead118da2117376fa6b8149e9eb2b09925eb",
     "sha256_scope": "contenu hors manifeste, JSON canonique trié compact",
-    "release_proposee": "v1.9.0",
+    "release_proposee": "v1.10.0",
     "checkings": {
       "bloquants_en_echec": 0,
-      "non_bloquants_en_echec": 5
+      "non_bloquants_en_echec": 7
     },
-    "release": "v1.9.0",
-    "release_url": "https://github.com/maximatique/CharlyNE/tree/main/releases/v1.9.0",
+    "release": "v1.10.0",
+    "release_url": "https://github.com/maximatique/CharlyNE/tree/main/releases/v1.10.0",
     "manifest_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/manifest.json",
     "kb_core_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/kb-core.json",
     "pointeur_latest": true,
-    "latest_release": "v1.9.0",
+    "latest_release": "v1.10.0",
     "latest_mis_a_jour_le": "2026-12-26",
     "regle_latest": "URL stable de connexion pour les IA et David Pocket : lire ce manifeste en premier, vérifier version et empreinte SHA-256, ne basculer que si la version est plus récente que celle en service. Chaque nouvelle release met à jour releases/latest/ dans le même geste de publication ; checking bloquant si latest ne désigne pas la release publiée. Les dossiers versionnés releases/vX.Y.Z/ restent l'historique immuable.",
-    "manifest_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/manifest.json",
-    "kb_core_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/kb-core.json",
+    "manifest_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/manifest.json",
+    "kb_core_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/kb-core.json",
     "urls_stables": {
       "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/manifest.json",
       "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/kb-core.json",
@@ -103,21 +103,21 @@
       "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/RELEASE.md"
     },
     "urls_versionnees": {
-      "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/manifest.json",
-      "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/kb-core.json",
-      "kb_core_jsonl": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/kb-core.jsonl",
-      "schema": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/schema.json",
-      "checkings": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/checkings.json",
-      "rapport_compilation": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/rapport-compilation.md",
-      "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/RELEASE.md"
+      "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/manifest.json",
+      "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/kb-core.json",
+      "kb_core_jsonl": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/kb-core.jsonl",
+      "schema": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/schema.json",
+      "checkings": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/checkings.json",
+      "rapport_compilation": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/rapport-compilation.md",
+      "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/RELEASE.md"
     },
     "scope_excluded_new_candidates": {
-      "Sources": 1,
-      "Extraits": 35,
-      "Connaissances": 1,
-      "Fiches transverses": 1
+      "Sources": 0,
+      "Extraits": 0,
+      "Connaissances": 0,
+      "Fiches transverses": 0
     },
-    "scope_note": "Incremental release: all newly validated objects, previous published items preserved. Newly pending objects excluded; do not infer promotions. Existing baseline checks inherited via SHA-256; new checks enumerated separately."
+    "scope_note": "Compilation incrémentale : 35 extraits validés et vérifiés intégralement, 1 source, 1 connaissance et 1 fiche statistique ; 4 références documentaires vidéo sur connaissances et fiches existantes, sans promotion ni modification des assertions. Contrôles historiques hérités de v1.9.0. Manques explicites : audio DLIVE et affirmations non corroborés, classeur Insee 1960–2025 non récupéré."
   },
   "concepts": [
     {
@@ -7116,7 +7116,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-004314000",
+          "locator": "01:11:54–01:15:05 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4314s",
+          "sha256": "3bbfd086287046d7b1700e63aaebf77883769d3bddf57cea669cc18ccf45a681",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Déclaration attribuée dans la transcription automatique ; pas une preuve indépendante ni une citation vérifiée."
+        }
+      ]
     },
     {
       "id": "NE-ECO-003",
@@ -8135,7 +8148,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-003316000",
+          "locator": "00:55:16–00:56:36 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3316s",
+          "sha256": "fca92b631b1de3c83ce5e7daf9a6acfb020f6397e976e457ab8a9c9bd3f460e3",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Déclaration attribuée dans la transcription automatique ; pas une preuve indépendante ni une citation vérifiée."
+        }
+      ]
     },
     {
       "id": "NE-EDU-004",
@@ -8505,7 +8531,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001490000",
+          "locator": "00:24:50–00:25:40 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1490s",
+          "sha256": "1b32a4c93a8270ce290e8a27abe40a895927b807ba96d5299d8423699a22459e",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Déclaration attribuée dans la transcription automatique ; pas une preuve indépendante ni une citation vérifiée."
+        }
+      ]
     },
     {
       "id": "NE-ENE-002",
@@ -11407,7 +11446,20 @@
       ],
       "preuve_statut": "localisee",
       "preuve_a_rattacher": false,
-      "signalement_preuve": null
+      "signalement_preuve": null,
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-004691000",
+          "locator": "01:18:11–01:21:13 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4691s",
+          "sha256": "94b0c2ab4bd557ff5e11c3228d226c030c927e10cd0884aad1a43a61d85abdbb",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Déclaration attribuée dans la transcription automatique ; pas une preuve indépendante ni une citation vérifiée."
+        }
+      ]
     },
     {
       "id": "NE-RET-002",
@@ -16821,6 +16873,69 @@
       "preuve_statut": "besoin_de_sourcer",
       "preuve_a_rattacher": true,
       "signalement_preuve": "besoin de sourcer / preuve à rattacher"
+    },
+    {
+      "id": "NE-FIN-005",
+      "title": "Repères statistiques des finances publiques françaises en 2025",
+      "type_format": "FAIT_CHIFFRE / Repère chiffré",
+      "concepts_path": [
+        "Économie et finances publiques",
+        "Finances publiques",
+        "Déficit et dette"
+      ],
+      "concepts": [
+        "LEX-T-finances-publiques",
+        "LEX-T-finances-publiques-deficit-et-dette"
+      ],
+      "concepts_non_reconnus": [],
+      "concepts_ambigus": [],
+      "status": "ACTIVE",
+      "travail": "VALIDE — repère statistique Insee, 2025 provisoire ; capture HTML 2020–2025 ; pas preuve de la position NE-FIN-004.",
+      "assertion": "Selon l'Insee, les dépenses des administrations publiques représentent 57,3 % du PIB en France en 2025, les recettes 52,2 %, le déficit 5,1 % et la dette publique brute 115,7 %. Ces données sont provisoires.",
+      "assertion_source": "Maître Drive vérifié",
+      "priority": null,
+      "validity_date": "2025-12-31",
+      "updated": "2026-12-26",
+      "proofs": [
+        {
+          "source": "SRC-INSEE-APU-2026-08",
+          "chunk": "INSEE-APU-001",
+          "locator": "Tableau « Dépenses et recettes publiques », lignes Dépenses et Recettes, y compris hors éléments imputés, 2020–2025 ; 2024 sd, 2025 p",
+          "sha256": "0cb0ee9bb2d331b1be8c6684b9bec6d8bcf3588374d225a96a6ce01796956409",
+          "degree": "direct",
+          "url": "https://www.insee.fr/fr/statistiques/2381414",
+          "statut": "VALIDE",
+          "degre": "direct",
+          "role": "preuve"
+        },
+        {
+          "source": "SRC-INSEE-APU-2026-08",
+          "chunk": "INSEE-APU-002",
+          "locator": "Tableau « Dépenses et recettes publiques », ligne Déficit au sens de Maastricht, 2020–2025 ; 2024 sd, 2025 p",
+          "sha256": "f59c63adcfedb617b7f06228dfb42d58546da65b29cd1ef7c9d3344582735960",
+          "degree": "direct",
+          "url": "https://www.insee.fr/fr/statistiques/2381414",
+          "statut": "VALIDE",
+          "degre": "direct",
+          "role": "preuve"
+        },
+        {
+          "source": "SRC-INSEE-APU-2026-08",
+          "chunk": "INSEE-APU-003",
+          "locator": "Tableau « Dépenses et recettes publiques », lignes Dette brute et Dette nette, 2020–2025 ; 2024 sd, 2025 p",
+          "sha256": "8494517c65b438af99726dbd632486dcca8ba1998e0808fee84179cdbfc613d8",
+          "degree": "direct",
+          "url": "https://www.insee.fr/fr/statistiques/2381414",
+          "statut": "VALIDE",
+          "degre": "direct",
+          "role": "preuve"
+        }
+      ],
+      "fiche_registre": "Ouvrir la fiche",
+      "relations": [],
+      "preuve_statut": "localisee",
+      "preuve_a_rattacher": false,
+      "signalement_preuve": null
     }
   ],
   "relations": {
@@ -19414,6 +19529,19 @@
         "FT-ECO-001",
         "FT-ETAT-001",
         "FT-CULT-001"
+      ],
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-003316000",
+          "locator": "00:55:16–00:56:36 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3316s",
+          "sha256": "fca92b631b1de3c83ce5e7daf9a6acfb020f6397e976e457ab8a9c9bd3f460e3",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Déclaration attribuée dans la transcription automatique ; pas une preuve indépendante ni une citation vérifiée."
+        }
       ]
     },
     {
@@ -20999,6 +21127,19 @@
       "related": [
         "FT-ECO-001",
         "FT-ETAT-001"
+      ],
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-004314000",
+          "locator": "01:11:54–01:15:05 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4314s",
+          "sha256": "3bbfd086287046d7b1700e63aaebf77883769d3bddf57cea669cc18ccf45a681",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Déclaration attribuée dans la transcription automatique ; pas une preuve indépendante ni une citation vérifiée."
+        }
       ]
     },
     {
@@ -21921,6 +22062,19 @@
       "related": [
         "FT-ECO-002",
         "FT-ECO-001"
+      ],
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-004691000",
+          "locator": "01:18:11–01:21:13 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4691s",
+          "sha256": "94b0c2ab4bd557ff5e11c3228d226c030c927e10cd0884aad1a43a61d85abdbb",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Déclaration attribuée dans la transcription automatique ; pas une preuve indépendante ni une citation vérifiée."
+        }
       ]
     },
     {
@@ -22437,6 +22591,19 @@
       "related": [
         "FT-SOU-001",
         "FT-DEF-001"
+      ],
+      "references_documentaires": [
+        {
+          "source": "SRC-YT-x1zq7Ul3_FA",
+          "chunk": "SRC-YT-x1zq7Ul3_FA-001490000",
+          "locator": "00:24:50–00:25:40 (horodatage des repères)",
+          "url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1490s",
+          "sha256": "1b32a4c93a8270ce290e8a27abe40a895927b807ba96d5299d8423699a22459e",
+          "role": "contexte_documentaire",
+          "statut": "VALIDE",
+          "audio_verifie": false,
+          "portee": "Déclaration attribuée dans la transcription automatique ; pas une preuve indépendante ni une citation vérifiée."
+        }
       ]
     },
     {
@@ -33326,6 +33493,71 @@
         "n2": null
       },
       "body": "# Vrai ou faux : Assouplir le crédit immobilier, c'est obliger les banques à prêter\n\nVerdict : à nuancer. Non, selon l'auteur de la note : aucune obligation de prêter n'est demandée, seulement l'obligation d'examiner une demande présentée par un mandataire légal.\n\n## Énoncé\n\n« Assouplir le crédit immobilier, c'est obliger les banques à prêter. »\n\nNature de l'énoncé : objection reconstruite. Aucune fake news documentée avec circulation\ndans la base ; cet énoncé n'est pas présenté comme une rumeur en circulation\nprouvée. Statut : validée.\n\n## Verdict\n\n**À nuancer** — verdict du 23 décembre 2026, validé le 23 décembre 2026.\n\nRéponse attendue : **Faux**.\n\n## Justification\n\nNon, selon l'auteur de la note : aucune obligation de prêter n'est demandée, seulement l'obligation d'examiner une demande présentée par un mandataire légal.\n\nContribution d'un adhérent courtier adressée à David Lisnard en décembre 2026, position officielle non encore arrêtée — déjà couvert par une question existante, ici l'angle est le mécanisme. Contexte cité par la note : production de crédit habitat d'environ 235 milliards d'euros en 2022 à 119 milliards en 2024, taux d'effort de 35 % assurance comprise, durée de 25 ans ; chiffres non revérifiés à la source primaire.\n\n## Voir aussi\n\n- **Crédit immobilier et accès au logement, en une page** — la fiche programme liée, pour le détail, les\n  limites et les sources du sujet.\n\n## Sources\n\nAgriculture, culture, retraites, logement : note d'un adhérent courtier, décembre 2026, contribution de terrain à valider.\n\n---\n\n**Un manque dans cette fiche ?** Si tu as un lien ou un élément utile qui\nviendrait compléter ou corriger ce verdict, propose-le : il sera examiné et,\ns'il est retenu, intégré comme contribution étiquetée."
+    },
+    {
+      "id": "FT-ECO-003",
+      "title": "Finances publiques françaises en 2025 — repères Insee",
+      "type": "CHIFFRE",
+      "format": "chiffre",
+      "question": "Quels sont les principaux ratios de finances publiques en France en 2025 ?",
+      "audience": "public",
+      "status": "VALIDE",
+      "version": "0.2",
+      "updated": "2026-12-26",
+      "usages": [
+        "comprendre"
+      ],
+      "manques": [
+        "Historique 1960–2019 non récupéré",
+        "Prochaine révision statistique à contrôler"
+      ],
+      "knowledge": [
+        {
+          "id": "NE-FIN-005",
+          "role": "repere"
+        }
+      ],
+      "proofs": [
+        {
+          "source": "SRC-INSEE-APU-2026-08",
+          "chunk": "INSEE-APU-001",
+          "locator": "Tableau « Dépenses et recettes publiques », lignes Dépenses et Recettes, y compris hors éléments imputés, 2020–2025 ; 2024 sd, 2025 p",
+          "url": "https://www.insee.fr/fr/statistiques/2381414",
+          "statut": "VALIDE"
+        },
+        {
+          "source": "SRC-INSEE-APU-2026-08",
+          "chunk": "INSEE-APU-002",
+          "locator": "Tableau « Dépenses et recettes publiques », ligne Déficit au sens de Maastricht, 2020–2025 ; 2024 sd, 2025 p",
+          "url": "https://www.insee.fr/fr/statistiques/2381414",
+          "statut": "VALIDE"
+        },
+        {
+          "source": "SRC-INSEE-APU-2026-08",
+          "chunk": "INSEE-APU-003",
+          "locator": "Tableau « Dépenses et recettes publiques », lignes Dette brute et Dette nette, 2020–2025 ; 2024 sd, 2025 p",
+          "url": "https://www.insee.fr/fr/statistiques/2381414",
+          "statut": "VALIDE"
+        }
+      ],
+      "questions": [],
+      "related": [
+        "FT-ECO-001"
+      ],
+      "concept": "LEX-T-finances-publiques",
+      "concepts_lies": [],
+      "concept_pivot_registre": "Économie et finances publiques > Finances publiques",
+      "status_registre": "Validée",
+      "status_fichier": "VALIDE",
+      "publication": {
+        "incluse": true,
+        "decision": "validation attestée au registre"
+      },
+      "levels": {
+        "n1": "Selon l’Insee, en 2025 les dépenses publiques représentent 57,3 % du PIB, les recettes 52,2 %, le déficit 5,1 % et la dette brute 115,7 %. Données provisoires.",
+        "n2": null
+      },
+      "body": "# Finances publiques françaises en 2025 — repères Insee\n\nSelon l’Insee, en 2025 les dépenses publiques représentent 57,3 % du PIB, les recettes 52,2 %, le déficit 5,1 % et la dette brute 115,7 %. Données provisoires.\n\n## Repère\n- Valeurs exprimées en % du PIB, France, comptes nationaux annuels base 2020.\n- Dette publique brute au sens de Maastricht ; dette nette 108,4 % du PIB.\n- Les données 2024 sont semi-définitives et celles de 2025 provisoires.\n\n## Précautions\nCes ratios ne constituent ni un engagement de Nouvelle Énergie ni une démonstration de la faisabilité d'une mesure. Actualiser à la prochaine révision de l'Insee.\n\n## Voir aussi\nFT-ECO-001 — fiche sur les objectifs d'économies, distincte du constat documentaire.\n\n## Sources\n- Insee, Dépenses et recettes publiques, 28 août 2026 : https://www.insee.fr/fr/statistiques/2381414\n- NE-FIN-005, repère documentaire validé."
     }
   ],
   "sources": [
@@ -35347,6 +35579,39 @@
         "LEX-T-finances-publiques",
         "LEX-T-finances-publiques-deficit-et-dette"
       ]
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA",
+      "title": "DLIVE de Noël avec David Lisnard",
+      "type": "VIDEO",
+      "date": "2026-12-22",
+      "authority": "3",
+      "status": "ACTIVE",
+      "origin": "https://www.youtube.com/watch?v=x1zq7Ul3_FA",
+      "version": "1.0",
+      "concepts": [
+        "LEX-T-presidentielle-2027",
+        "LEX-T-institutions-loi-et-parlement",
+        "LEX-T-finances-publiques",
+        "LEX-T-economie-fiscalite-de-production",
+        "LEX-T-economie-fiscalite",
+        "LEX-T-sante",
+        "PROG-NE27-A2-02",
+        "LEX-T-education",
+        "LEX-T-institutions",
+        "LEX-T-energie",
+        "LEX-T-energie-nucleaire",
+        "LEX-T-agriculture",
+        "LEX-T-institutions-referendum",
+        "LEX-T-immigration",
+        "LEX-D-INSTIT",
+        "LEX-T-logement",
+        "LEX-T-finances-publiques-deficit-et-dette",
+        "LEX-T-justice",
+        "LEX-T-economie-travail",
+        "LEX-T-retraites"
+      ],
+      "validation_scope": "Intégrité de la transcription automatique ; audio et affirmations non vérifiés."
     }
   ],
   "extraits": [
@@ -52656,6 +52921,711 @@
       ],
       "knowledge": [],
       "fiches": []
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-000005000",
+      "title": "Ouverture, mobilisation et finalités politiques",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:00:05–00:03:11 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 3933,
+      "sha256": "93f6091016fbbe7e663c198e6298ee0238de553a057625146bf2f348b4c6f830",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=5s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-presidentielle-2027"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-000198000",
+      "title": "Adhésions : chiffres déclarés et échange avec un adhérent",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:03:18–00:10:34 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 8219,
+      "sha256": "35c48e8a5a15250c684ccb3a2b517defaa3d9cfabaca05a81faac717940e5544",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=198s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-presidentielle-2027"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-000639000",
+      "title": "Cumul des mandats et expérience des élus locaux",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:10:39–00:11:03 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 619,
+      "sha256": "57e74e43471bfe8775b0d05524cdd9d3da9f79a7926cb3029ceb4c499a3cedaf",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=639s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-institutions-loi-et-parlement"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-000671000",
+      "title": "Calendrier du chiffrage et économies annoncées",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:11:11–00:12:08 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1254,
+      "sha256": "87d76fbad046f644a86725b5a4637c7b14668e3cecb80fa5ca0cdc7c4a455bfd",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=671s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-finances-publiques"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-000735000",
+      "title": "Fiscalité des entreprises et dispositifs d’aide",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:12:15–00:12:56 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 918,
+      "sha256": "1f98950c73e65bb145bd7a3d412338215a15da37772c927fdec11229bd441c75",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=735s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-economie-fiscalite-de-production",
+        "LEX-T-economie-fiscalite"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-000866000",
+      "title": "Sécurité sociale : modalités et guichet unique",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:14:26–00:17:51 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 4060,
+      "sha256": "d92a9b68ab601d3e604c1904fd1d77a1088ba8c9a0da6869c04514ab664d5e3d",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=866s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-sante",
+        "PROG-NE27-A2-02"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-001078000",
+      "title": "Couverture universelle et efficacité du système de soins",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:17:58–00:19:29 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1815,
+      "sha256": "c9efdaf286d3a1ca86bd9c57e356568214b56b10f4e93db2cfefa2255404c6b4",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1078s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-sante",
+        "PROG-NE27-A2-02"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-001177000",
+      "title": "Prévention, investissements et autonomie sanitaire",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:19:37–00:20:50 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1459,
+      "sha256": "6e17373c9654959da461db99c79c8fcaa2df56cc1cfb931b56a39bcea83f2a5c",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1177s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-sante"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-001256000",
+      "title": "Nombre de parlementaires",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:20:56–00:21:19 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 455,
+      "sha256": "b753b1830b2cb7bac75777763b1fcea9b701af6ab78f385a42b4601718a549b0",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1256s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-institutions-loi-et-parlement"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-001286000",
+      "title": "Réforme et prospérité : réponse de principe",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:21:26–00:22:58 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1965,
+      "sha256": "75b65d5521801de54eccd7605180b790372753c25a3257112af4fbbd23218527",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1286s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-finances-publiques"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-001386000",
+      "title": "Éducation, discipline, secteur scolaire et choix des parents",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:23:06–00:24:19 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1539,
+      "sha256": "d99efc855f00555ae964dec2c1b369f5361a0a027c65c662ad559875028da299",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1386s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-education"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-001467000",
+      "title": "Institutions et responsabilité politique",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:24:27–00:24:40 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 407,
+      "sha256": "ef772762b00cadf92fb8292ed0865366f4e39822133d653d26288be321af99e1",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1467s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-institutions"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-001490000",
+      "title": "Énergie abordable et moyens pilotables décarbonés",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:24:50–00:25:40 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1105,
+      "sha256": "1b32a4c93a8270ce290e8a27abe40a895927b807ba96d5299d8423699a22459e",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=1490s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-energie",
+        "LEX-T-energie-nucleaire"
+      ],
+      "knowledge": [
+        "NE-ENE-001"
+      ],
+      "fiches": [
+        "FT-ENE-001"
+      ],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-002194000",
+      "title": "Agriculture : concurrence et normes",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:36:34–00:38:28 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 2541,
+      "sha256": "e06b1edd73ca52e0059fc05e4eab881c839e7303d7dceb5211863e5d9b8d7762",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2194s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-agriculture"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-002317000",
+      "title": "Indépendance de la démarche présidentielle",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:38:37–00:40:07 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1875,
+      "sha256": "22e3e1e46772bbb921380183c7879f9bfb22780b6a1f164282e5884221d88373",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2317s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-presidentielle-2027"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-002417000",
+      "title": "Référendums et immigration",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:40:17–00:41:40 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1776,
+      "sha256": "da3700d4ec4e26809ae9a58a3b3b352c47d4c4c696fb0c3326067ea83a6a33a0",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2417s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-institutions-referendum",
+        "LEX-T-immigration"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-002505000",
+      "title": "Outre-mer : adaptation et enjeux stratégiques",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:41:45–00:42:58 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1309,
+      "sha256": "9543e9f3f6b0564ed36dabaab7403149165042391a6f3e21a1e004e41be23a90",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2505s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-D-INSTIT"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-002582000",
+      "title": "Enfance en danger et périscolaire",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:43:02–00:45:23 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 3009,
+      "sha256": "0c577ac4e8141f003ad78fbb195333bf87bd1cd8b59682f4b78e71c62b622a55",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2582s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-education"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-002731000",
+      "title": "Handicap et accessibilité",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:45:31–00:47:01 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1740,
+      "sha256": "d6bf1f1e2a22d2821228f3bb635083730c67e0cadd85df0bfc021ad5413a420b",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2731s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "PROG-NE27-A2-02"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-002829000",
+      "title": "Séquence de questions et réponses sur les plages de Cannes",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:47:09–00:48:13 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1344,
+      "sha256": "42d121540aedf6b8558bfd11cf5488081ec88e814d87ecc289980949d0f99352",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=2829s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-sante"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-003012000",
+      "title": "Politique sociale et aides locales",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:50:12–00:52:51 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 3385,
+      "sha256": "ef4b064ad721ca0011ca2e5b64ee53bd3662a02bf386cb979ac35eb82f6db3ab",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3012s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "PROG-NE27-A2-02"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-003179000",
+      "title": "Sécurité sociale : possibilité de maintien dans le système",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:52:59–00:55:11 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 2851,
+      "sha256": "dfd5f0dcb36cae9ce49418ff09a8f706d952a36e70182509c5da59e10ab2e4dd",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3179s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-sante",
+        "PROG-NE27-A2-02"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-003316000",
+      "title": "Statut des enseignants titulaires",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:55:16–00:56:36 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1690,
+      "sha256": "fca92b631b1de3c83ce5e7daf9a6acfb020f6397e976e457ab8a9c9bd3f460e3",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3316s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-education"
+      ],
+      "knowledge": [
+        "NE-EDU-003"
+      ],
+      "fiches": [
+        "FT-EDU-001"
+      ],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-003399000",
+      "title": "Fiscalité résidentielle et collectivités",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "00:56:39–01:00:22 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 4660,
+      "sha256": "829d571a022577d3213ead6376b8f49d9df2b7f76a911aa4f08e0810b9d63b77",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3399s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-economie-fiscalite",
+        "LEX-T-logement"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-003624000",
+      "title": "Gestion et endettement de Cannes : déclarations à vérifier",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "01:00:24–01:05:12 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 6365,
+      "sha256": "35b2c0ebdda328f9746ec167483da1a4c0b658bbe2676183e3393f98565927bb",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3624s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-finances-publiques-deficit-et-dette",
+        "LEX-D-INSTIT"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-003916000",
+      "title": "Dette publique : annulation et déficit",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "01:05:16–01:07:51 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 3391,
+      "sha256": "229e65ef7bd4f468e1e2e4948c774c267dc11eac09dffc61e2857e84f27b6139",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=3916s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-finances-publiques-deficit-et-dette"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-004078000",
+      "title": "Logement social et délinquance : proposition et conditions",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "01:07:58–01:09:18 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 1774,
+      "sha256": "a5320be5e0fc3f0574a8182ada3584fafa87c81bfd6c21672c9358942e183a2a",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4078s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-logement",
+        "LEX-T-justice"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-004168000",
+      "title": "Majorité parlementaire, dissolution et voies de réforme",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "01:09:28–01:11:45 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 2811,
+      "sha256": "712934e0aba100e3b904307927d3b06e71c883da6c6e0c06d9dfb59672365b2d",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4168s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-institutions-loi-et-parlement",
+        "LEX-T-institutions-referendum"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-004314000",
+      "title": "Contrat de travail unique et accès à l’emploi",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "01:11:54–01:15:05 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 3798,
+      "sha256": "3bbfd086287046d7b1700e63aaebf77883769d3bddf57cea669cc18ccf45a681",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4314s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-economie-travail"
+      ],
+      "knowledge": [
+        "NE-ECO-002"
+      ],
+      "fiches": [
+        "FT-ECO-002"
+      ],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-004542000",
+      "title": "Audiovisuel public et économies de fonctionnement",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "01:15:42–01:18:02 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 2716,
+      "sha256": "5358d809a412beb5a194d41b36f211f71e783786d3307df103df426be21a9cfa",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4542s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-finances-publiques"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-004691000",
+      "title": "Retraites : choix du départ et transition",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "01:18:11–01:21:13 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 3529,
+      "sha256": "94b0c2ab4bd557ff5e11c3228d226c030c927e10cd0884aad1a43a61d85abdbb",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4691s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-retraites"
+      ],
+      "knowledge": [
+        "NE-RET-001"
+      ],
+      "fiches": [
+        "FT-RET-001"
+      ],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "SRC-YT-x1zq7Ul3_FA-004881000",
+      "title": "Impôt sur la fortune",
+      "source_label": "SRC-YT-x1zq7Ul3_FA — DLIVE de Noël avec David Lisnard",
+      "locator": "01:21:21–01:21:44 (horodatage des repères)",
+      "status": "VALIDE",
+      "chars": 645,
+      "sha256": "b44220b0ae1679a0bbaefdeccffa510e3960016cf75468d5597bb6806bfb8ec0",
+      "drive_path": "01_SOURCES/02_Videos/01_Transcriptions/2026-12-22 - YouTube - DLIVE de Noël - extraits A_VALIDER.md",
+      "drive_url": "https://drive.google.com/open?id=1k-oeWPgsNsmI6wrNWxXQZe1Vfx2lYtuC",
+      "passage_url": "https://www.youtube.com/watch?v=x1zq7Ul3_FA&t=4881s",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-economie-fiscalite"
+      ],
+      "knowledge": [],
+      "fiches": [],
+      "validation_scope": "Transcription automatique : source documentaire, audio et affirmations non vérifiés."
+    },
+    {
+      "id": "INSEE-APU-001",
+      "title": "Dépenses et recettes publiques",
+      "source_label": "SRC-INSEE-APU-2026-08 — Insee — Dépenses et recettes publiques (tableau HTML 2020–2025)",
+      "locator": "Tableau « Dépenses et recettes publiques », lignes Dépenses et Recettes, y compris hors éléments imputés, 2020–2025 ; 2024 sd, 2025 p",
+      "status": "VALIDE",
+      "chars": 386,
+      "sha256": "0cb0ee9bb2d331b1be8c6684b9bec6d8bcf3588374d225a96a6ce01796956409",
+      "drive_path": "01_SOURCES/06_Secondaires/SRC-INSEE-APU-2026-08-extraits.md",
+      "drive_url": "https://drive.google.com/open?id=1EyQOy8lpLbAQUbBtHJF-v3qDRMmTtId8",
+      "passage_url": "https://www.insee.fr/fr/statistiques/2381414",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-finances-publiques"
+      ],
+      "knowledge": [
+        "NE-FIN-005"
+      ],
+      "fiches": [
+        "FT-ECO-003"
+      ],
+      "validation_scope": "Tableau Insee 2020–2025 ; 2024 semi-définitif, 2025 provisoire."
+    },
+    {
+      "id": "INSEE-APU-002",
+      "title": "Déficit public au sens de Maastricht",
+      "source_label": "SRC-INSEE-APU-2026-08 — Insee — Dépenses et recettes publiques (tableau HTML 2020–2025)",
+      "locator": "Tableau « Dépenses et recettes publiques », ligne Déficit au sens de Maastricht, 2020–2025 ; 2024 sd, 2025 p",
+      "status": "VALIDE",
+      "chars": 188,
+      "sha256": "f59c63adcfedb617b7f06228dfb42d58546da65b29cd1ef7c9d3344582735960",
+      "drive_path": "01_SOURCES/06_Secondaires/SRC-INSEE-APU-2026-08-extraits.md",
+      "drive_url": "https://drive.google.com/open?id=1EyQOy8lpLbAQUbBtHJF-v3qDRMmTtId8",
+      "passage_url": "https://www.insee.fr/fr/statistiques/2381414",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-finances-publiques",
+        "LEX-T-finances-publiques-deficit-et-dette"
+      ],
+      "knowledge": [
+        "NE-FIN-005"
+      ],
+      "fiches": [
+        "FT-ECO-003"
+      ],
+      "validation_scope": "Tableau Insee 2020–2025 ; 2024 semi-définitif, 2025 provisoire."
+    },
+    {
+      "id": "INSEE-APU-003",
+      "title": "Dette publique brute et nette",
+      "source_label": "SRC-INSEE-APU-2026-08 — Insee — Dépenses et recettes publiques (tableau HTML 2020–2025)",
+      "locator": "Tableau « Dépenses et recettes publiques », lignes Dette brute et Dette nette, 2020–2025 ; 2024 sd, 2025 p",
+      "status": "VALIDE",
+      "chars": 302,
+      "sha256": "8494517c65b438af99726dbd632486dcca8ba1998e0808fee84179cdbfc613d8",
+      "drive_path": "01_SOURCES/06_Secondaires/SRC-INSEE-APU-2026-08-extraits.md",
+      "drive_url": "https://drive.google.com/open?id=1EyQOy8lpLbAQUbBtHJF-v3qDRMmTtId8",
+      "passage_url": "https://www.insee.fr/fr/statistiques/2381414",
+      "consigne_le": "2026-12-22",
+      "concepts": [
+        "LEX-T-finances-publiques",
+        "LEX-T-finances-publiques-deficit-et-dette"
+      ],
+      "knowledge": [
+        "NE-FIN-005"
+      ],
+      "fiches": [
+        "FT-ECO-003"
+      ],
+      "validation_scope": "Tableau Insee 2020–2025 ; 2024 semi-définitif, 2025 provisoire."
     }
   ],
   "competences": [
@@ -52903,15 +53873,19 @@
       "PROP-LOG-014"
     ],
     "2024": [
+      "FT-ECO-003",
       "PROP-LOG-001"
     ],
     "2025": [
+      "FT-ECO-003",
+      "NE-FIN-005",
       "PROP-LOG-003",
       "PROP-LOG-005",
       "PROP-LOG-006"
     ],
     "2026": [
       "CHARLY-METH-014",
+      "FT-ECO-003",
       "FT-VF-002",
       "FT-VF-006",
       "FT-VF-009",
@@ -53115,6 +54089,7 @@
       "NE-STATE-003"
     ],
     "administrations": [
+      "NE-FIN-005",
       "NE-STATE-005"
     ],
     "administrative": [
@@ -53323,6 +54298,7 @@
       "PROP-GEO-008"
     ],
     "annuels": [
+      "FT-ECO-003",
       "NE-STATE-006"
     ],
     "ans": [
@@ -53350,6 +54326,7 @@
       "NE-CLI-001"
     ],
     "aout": [
+      "FT-ECO-003",
       "FT-VF-041",
       "FT-VF-071",
       "NE-ID-007",
@@ -53659,6 +54636,7 @@
       "NE-ENV-001"
     ],
     "base": [
+      "FT-ECO-003",
       "FT-VF-016",
       "FT-VF-045",
       "FT-VF-067",
@@ -54177,6 +55155,7 @@
       "NE-EDU-002"
     ],
     "comptes": [
+      "FT-ECO-003",
       "NE-DOC-003",
       "PROP-LOG-019"
     ],
@@ -54842,7 +55821,9 @@
       "NE-FIN-004"
     ],
     "depenses": [
-      "CHARLY-METH-014"
+      "CHARLY-METH-014",
+      "FT-ECO-003",
+      "NE-FIN-005"
     ],
     "deplafonner": [
       "NE-FAM-001"
@@ -54920,11 +55901,13 @@
       "NE-DEC-004"
     ],
     "dette": [
+      "FT-ECO-003",
       "FT-VF-051",
       "FT-VF-075",
       "NE-ARG-003",
       "NE-DL-004",
-      "NE-FIN-001"
+      "NE-FIN-001",
+      "NE-FIN-005"
     ],
     "deux": [
       "FT-VF-011",
@@ -55038,7 +56021,8 @@
       "NE-DEF-001"
     ],
     "distincte": [
-      "CHARLY-METH-013"
+      "CHARLY-METH-013",
+      "FT-ECO-003"
     ],
     "distinction": [
       "CHARLY-METH-005"
@@ -55127,7 +56111,9 @@
       "NE-STATE-005"
     ],
     "donnees": [
-      "NE-ECO-004"
+      "FT-ECO-003",
+      "NE-ECO-004",
+      "NE-FIN-005"
     ],
     "donner": [
       "FT-GUIDE-008",
@@ -55252,6 +56238,7 @@
     ],
     "economies": [
       "FT-ECO-001",
+      "FT-ECO-003",
       "FT-VF-013",
       "FT-VF-050",
       "FT-VF-051",
@@ -55398,6 +56385,7 @@
       "FT-DL-001",
       "FT-DOC-001",
       "FT-ECO-002",
+      "FT-ECO-003",
       "FT-EDU-001",
       "FT-ENE-001",
       "FT-IMM-001",
@@ -55432,6 +56420,7 @@
       "FT-VF-007"
     ],
     "engagement": [
+      "FT-ECO-003",
       "FT-VF-007"
     ],
     "engrais": [
@@ -55940,6 +56929,7 @@
     ],
     "fiche": [
       "CHARLY-METH-012",
+      "FT-ECO-003",
       "FT-VF-001",
       "FT-VF-066"
     ],
@@ -55956,6 +56946,7 @@
       "PROP-VA-006"
     ],
     "fin": [
+      "FT-ECO-003",
       "FT-GUIDE-005",
       "FT-RET-001",
       "FT-VF-039",
@@ -56144,6 +57135,7 @@
     ],
     "france": [
       "FT-DEF-001",
+      "FT-ECO-003",
       "FT-IMM-001",
       "FT-SOU-001",
       "FT-VF-060",
@@ -56152,6 +57144,7 @@
       "NE-DOC-009",
       "NE-DOC-011",
       "NE-ENV-001",
+      "NE-FIN-005",
       "NE-ID-005",
       "NE-INT-001",
       "NE-OBJ-003"
@@ -57146,6 +58139,7 @@
       "CHARLY-METH-005"
     ],
     "mesure": [
+      "FT-ECO-003",
       "FT-VF-007",
       "FT-VF-023",
       "FT-VF-065"
@@ -57397,6 +58391,7 @@
       "PROP-VA-014"
     ],
     "nationaux": [
+      "FT-ECO-003",
       "NE-ID-004"
     ],
     "neerlandais": [
@@ -57511,6 +58506,7 @@
       "FT-DL-001",
       "FT-DOC-001",
       "FT-ECO-002",
+      "FT-ECO-003",
       "FT-EDU-001",
       "FT-ENE-001",
       "FT-IMM-001",
@@ -57579,6 +58575,7 @@
       "PROP-VA-012"
     ],
     "objectifs": [
+      "FT-ECO-003",
       "FT-VF-076",
       "NE-DL-005"
     ],
@@ -57937,8 +58934,10 @@
       "NE-SAN-005"
     ],
     "pib": [
+      "FT-ECO-003",
       "FT-VF-013",
-      "NE-FIN-004"
+      "NE-FIN-004",
+      "NE-FIN-005"
     ],
     "pilier": [
       "NE-AGR-001",
@@ -58571,18 +59570,22 @@
     ],
     "publique": [
       "FT-DOC-001",
+      "FT-ECO-003",
       "FT-VF-013",
       "NE-DOC-006",
       "NE-FIN-002",
       "NE-FIN-004",
+      "NE-FIN-005",
       "NE-ID-001",
       "NE-ID-003",
       "NE-STATE-006"
     ],
     "publiques": [
+      "FT-ECO-003",
       "FT-VF-082",
       "NE-DEC-003",
-      "NE-DL-002"
+      "NE-DL-002",
+      "NE-FIN-005"
     ],
     "puis": [
       "CHARLY-METH-001",
@@ -58753,8 +59756,10 @@
       "NE-STATE-003"
     ],
     "recettes": [
+      "FT-ECO-003",
       "FT-VF-083",
-      "NE-DEC-004"
+      "NE-DEC-004",
+      "NE-FIN-005"
     ],
     "recherche": [
       "NE-ENE-001",
@@ -59269,6 +60274,7 @@
       "NE-SOC-001"
     ],
     "revision": [
+      "FT-ECO-003",
       "FT-VF-023",
       "FT-VF-070",
       "NE-IMM-002"
@@ -59436,6 +60442,7 @@
     ],
     "selon": [
       "FT-DEC-001",
+      "FT-ECO-003",
       "FT-VF-015",
       "FT-VF-017",
       "FT-VF-057",
@@ -59444,6 +60451,7 @@
       "NE-EDU-001",
       "NE-EDU-004",
       "NE-ENV-002",
+      "NE-FIN-005",
       "NE-HOU-001",
       "NE-SAN-004",
       "NE-STATE-002"
@@ -59636,7 +60644,8 @@
       "FT-GUIDE-007"
     ],
     "sources": [
-      "CHARLY-METH-001"
+      "CHARLY-METH-001",
+      "FT-ECO-003"
     ],
     "sourcing": [
       "CHARLY-METH-012"
@@ -60179,6 +61188,7 @@
       "NE-DOC-001"
     ],
     "valeurs": [
+      "FT-ECO-003",
       "PROP-VA-001",
       "PROP-VA-002",
       "PROP-VA-003",
@@ -60578,6 +61588,7 @@
       "FT-VF-042"
     ],
     "les": [
+      "FT-ECO-003",
       "FT-VF-042",
       "FT-VF-045",
       "FT-VF-047",
@@ -60605,7 +61616,8 @@
       "FT-VF-084",
       "FT-VF-085",
       "FT-VF-089",
-      "FT-VF-090"
+      "FT-VF-090",
+      "NE-FIN-005"
     ],
     "gouverner": [
       "FT-VF-042"
@@ -60623,6 +61635,7 @@
       "FT-VF-043"
     ],
     "une": [
+      "FT-ECO-003",
       "FT-VF-043",
       "FT-VF-044",
       "FT-VF-047",
@@ -60690,6 +61703,7 @@
       "FT-VF-046"
     ],
     "sont": [
+      "FT-ECO-003",
       "FT-VF-046",
       "FT-VF-052",
       "FT-VF-066",
@@ -60697,7 +61711,8 @@
       "FT-VF-069",
       "FT-VF-071",
       "FT-VF-076",
-      "FT-VF-088"
+      "FT-VF-088",
+      "NE-FIN-005"
     ],
     "aux": [
       "FT-VF-046",
@@ -60748,7 +61763,8 @@
       "FT-VF-085",
       "FT-VF-086",
       "FT-VF-088",
-      "FT-VF-089"
+      "FT-VF-089",
+      "NE-FIN-005"
     ],
     "presque": [
       "FT-VF-046"
@@ -60892,6 +61908,7 @@
       "FT-VF-050"
     ],
     "sur": [
+      "FT-ECO-003",
       "FT-VF-050",
       "FT-VF-051",
       "FT-VF-052",
@@ -60939,8 +61956,10 @@
       "FT-VF-052"
     ],
     "ces": [
+      "FT-ECO-003",
       "FT-VF-052",
-      "FT-VF-088"
+      "FT-VF-088",
+      "NE-FIN-005"
     ],
     "trajectoire": [
       "FT-VF-052"
@@ -60974,6 +61993,7 @@
       "FT-VF-055"
     ],
     "sens": [
+      "FT-ECO-003",
       "FT-VF-055"
     ],
     "autorisations": [
@@ -61068,7 +62088,9 @@
       "FT-VF-067"
     ],
     "statistiques": [
-      "FT-VF-067"
+      "FT-ECO-003",
+      "FT-VF-067",
+      "NE-FIN-005"
     ],
     "releveraient": [
       "FT-VF-067"
@@ -61101,6 +62123,7 @@
       "FT-VF-069"
     ],
     "aussi": [
+      "FT-ECO-003",
       "FT-VF-069"
     ],
     "delictuels": [
@@ -61288,6 +62311,120 @@
     ],
     "banques": [
       "FT-VF-090"
+    ],
+    "deficit": [
+      "FT-ECO-003",
+      "NE-FIN-005"
+    ],
+    "brute": [
+      "FT-ECO-003",
+      "NE-FIN-005"
+    ],
+    "115": [
+      "FT-ECO-003",
+      "NE-FIN-005"
+    ],
+    "provisoires": [
+      "FT-ECO-003",
+      "NE-FIN-005"
+    ],
+    "representent": [
+      "FT-ECO-003",
+      "NE-FIN-005"
+    ],
+    "reperes": [
+      "FT-ECO-003",
+      "NE-FIN-005"
+    ],
+    "finances": [
+      "FT-ECO-003",
+      "NE-FIN-005"
+    ],
+    "francaises": [
+      "FT-ECO-003",
+      "NE-FIN-005"
+    ],
+    "insee": [
+      "FT-ECO-003",
+      "NE-FIN-005"
+    ],
+    "valide": [
+      "FT-ECO-003"
+    ],
+    "documentaire": [
+      "FT-ECO-003"
+    ],
+    "exprimees": [
+      "FT-ECO-003"
+    ],
+    "celles": [
+      "FT-ECO-003"
+    ],
+    "2381414": [
+      "FT-ECO-003"
+    ],
+    "ratios": [
+      "FT-ECO-003"
+    ],
+    "prochaine": [
+      "FT-ECO-003"
+    ],
+    "constituent": [
+      "FT-ECO-003"
+    ],
+    "constat": [
+      "FT-ECO-003"
+    ],
+    "005": [
+      "FT-ECO-003"
+    ],
+    "demonstration": [
+      "FT-ECO-003"
+    ],
+    "voir": [
+      "FT-ECO-003"
+    ],
+    "semi": [
+      "FT-ECO-003"
+    ],
+    "precautions": [
+      "FT-ECO-003"
+    ],
+    "repere": [
+      "FT-ECO-003"
+    ],
+    "2020": [
+      "FT-ECO-003"
+    ],
+    "108": [
+      "FT-ECO-003"
+    ],
+    "definitives": [
+      "FT-ECO-003"
+    ],
+    "www": [
+      "FT-ECO-003"
+    ],
+    "actualiser": [
+      "FT-ECO-003"
+    ],
+    "faisabilite": [
+      "FT-ECO-003"
+    ],
+    "maastricht": [
+      "FT-ECO-003"
+    ],
+    "001": [
+      "FT-ECO-003"
+    ],
+    "nette": [
+      "FT-ECO-003"
+    ],
+    "https": [
+      "FT-ECO-003"
+    ],
+    "eco": [
+      "FT-ECO-003"
     ]
   }
 }

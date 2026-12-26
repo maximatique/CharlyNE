@@ -1,5 +1,5 @@
 {
-  "kb_version": "0.5.0-rc8",
+  "kb_version": "0.5.0-rc9",
   "schema_version": "2.1",
   "fiche_model_version": "fiche-type-programme + vrai-faux schéma 2.1",
   "spec_charlykb": "v1.8.1 (26 décembre 2026)",
@@ -31,33 +31,33 @@
       "knowledge_segments_ambigus": 62,
       "knowledge_avec_segment_ambigu": 62,
       "sources_sans_concept": 41,
-      "sources_citees": 118,
+      "sources_citees": 119,
       "extraits_sans_concept": 108,
-      "extraits_lies_connaissance_ou_fiche": 84
+      "extraits_lies_connaissance_ou_fiche": 91
     }
   },
   "regle_preuve": "preuve non prérequis (Max, 2026-12-21) : connaissance sans preuve localisée validée telle quelle, signalement besoin de sourcer / preuve à rattacher porté dans la connaissance ; checking non bloquant, ni dérogation ni contournement",
-  "decision_fiches": "Fiches validées : 117",
+  "decision_fiches": "Fiches validées : 118",
   "spec_david_pocket": "v0.18 chapitre 6",
-  "compiled_at": "2026-12-26T14:23:00+01:00",
-  "published_at": "2026-12-26T14:23:00+01:00",
-  "statut": "PUBLIÉ — v1.9.0",
+  "compiled_at": "2026-12-26T16:24:00+01:00",
+  "published_at": "2026-12-26T16:25:00+01:00",
+  "statut": "PUBLIÉ — v1.10.0",
   "source": "Release de référence vérifiée + instantané du registre et maîtres des nouveaux objets validés",
   "counts": {
     "concepts": 225,
-    "knowledge": 200,
+    "knowledge": 201,
     "relations": 221,
-    "fiches": 117,
-    "sources": 150,
+    "fiches": 118,
+    "sources": 151,
     "extraits_registre": 941,
     "competences": 16,
-    "index_terms": 1847,
+    "index_terms": 1882,
     "knowledge_active_sans_preuve_localisee_signalees": 29,
     "knowledge_sans_preuve_localisee_signalees": 71,
-    "fiches_valide": 117,
+    "fiches_valide": 118,
     "fiches_vrai_faux": 90,
     "fiches_a_valider": 0,
-    "extraits_index": 906,
+    "extraits_index": 941,
     "orphelins": {
       "knowledge_sans_concept": 0,
       "knowledge_segments_non_reconnus": 106,
@@ -65,33 +65,33 @@
       "knowledge_segments_ambigus": 62,
       "knowledge_avec_segment_ambigu": 62,
       "sources_sans_concept": 41,
-      "sources_citees": 118,
+      "sources_citees": 119,
       "extraits_sans_concept": 108,
-      "extraits_lies_connaissance_ou_fiche": 84
+      "extraits_lies_connaissance_ou_fiche": 91
     },
-    "extraits_valides": 905,
+    "extraits_valides": 940,
     "extraits_a_valider": 1,
-    "sources_actives": 150,
-    "fiches_registre_validees": 117,
+    "sources_actives": 151,
+    "fiches_registre_validees": 118,
     "knowledge_assertions_manquantes": 75
   },
-  "sha256": "c36d75c1e6b0f78daa8ff72efd7600ad8a391ef95d6ddb4fade3f6ac7e8a0074",
+  "sha256": "5d022721c0963e3a0bab837da6b2ead118da2117376fa6b8149e9eb2b09925eb",
   "sha256_scope": "contenu hors manifeste, JSON canonique trié compact",
-  "release_proposee": "v1.9.0",
+  "release_proposee": "v1.10.0",
   "checkings": {
     "bloquants_en_echec": 0,
-    "non_bloquants_en_echec": 5
+    "non_bloquants_en_echec": 7
   },
-  "release": "v1.9.0",
-  "release_url": "https://github.com/maximatique/CharlyNE/tree/main/releases/v1.9.0",
+  "release": "v1.10.0",
+  "release_url": "https://github.com/maximatique/CharlyNE/tree/main/releases/v1.10.0",
   "manifest_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/manifest.json",
   "kb_core_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/kb-core.json",
   "pointeur_latest": true,
-  "latest_release": "v1.9.0",
+  "latest_release": "v1.10.0",
   "latest_mis_a_jour_le": "2026-12-26",
   "regle_latest": "URL stable de connexion pour les IA et David Pocket : lire ce manifeste en premier, vérifier version et empreinte SHA-256, ne basculer que si la version est plus récente que celle en service. Chaque nouvelle release met à jour releases/latest/ dans le même geste de publication ; checking bloquant si latest ne désigne pas la release publiée. Les dossiers versionnés releases/vX.Y.Z/ restent l'historique immuable.",
-  "manifest_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/manifest.json",
-  "kb_core_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/kb-core.json",
+  "manifest_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/manifest.json",
+  "kb_core_versionne_url": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/kb-core.json",
   "urls_stables": {
     "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/manifest.json",
     "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/kb-core.json",
@@ -102,19 +102,19 @@
     "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/latest/RELEASE.md"
   },
   "urls_versionnees": {
-    "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/manifest.json",
-    "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/kb-core.json",
-    "kb_core_jsonl": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/kb-core.jsonl",
-    "schema": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/schema.json",
-    "checkings": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/checkings.json",
-    "rapport_compilation": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/rapport-compilation.md",
-    "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.9.0/RELEASE.md"
+    "manifest": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/manifest.json",
+    "kb_core": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/kb-core.json",
+    "kb_core_jsonl": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/kb-core.jsonl",
+    "schema": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/schema.json",
+    "checkings": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/checkings.json",
+    "rapport_compilation": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/rapport-compilation.md",
+    "release_notes": "https://raw.githubusercontent.com/maximatique/CharlyNE/main/releases/v1.10.0/RELEASE.md"
   },
   "scope_excluded_new_candidates": {
-    "Sources": 1,
-    "Extraits": 35,
-    "Connaissances": 1,
-    "Fiches transverses": 1
+    "Sources": 0,
+    "Extraits": 0,
+    "Connaissances": 0,
+    "Fiches transverses": 0
   },
-  "scope_note": "Incremental release: all newly validated objects, previous published items preserved. Newly pending objects excluded; do not infer promotions. Existing baseline checks inherited via SHA-256; new checks enumerated separately."
+  "scope_note": "Compilation incrémentale : 35 extraits validés et vérifiés intégralement, 1 source, 1 connaissance et 1 fiche statistique ; 4 références documentaires vidéo sur connaissances et fiches existantes, sans promotion ni modification des assertions. Contrôles historiques hérités de v1.9.0. Manques explicites : audio DLIVE et affirmations non corroborés, classeur Insee 1960–2025 non récupéré."
 }
