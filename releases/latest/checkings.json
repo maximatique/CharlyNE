@@ -1,6 +1,6 @@
 [
   {
-    "checking": "Concepts : identifiants uniques",
+    "checking": "Base publiée concordante : Ontologie",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -8,7 +8,7 @@
     "detail": ""
   },
   {
-    "checking": "Concepts : concordance des identifiants registre",
+    "checking": "Base publiée concordante : Sources",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -16,7 +16,7 @@
     "detail": ""
   },
   {
-    "checking": "Sources : identifiants uniques",
+    "checking": "Base publiée concordante : Extraits",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -24,7 +24,7 @@
     "detail": ""
   },
   {
-    "checking": "Sources : concordance des identifiants registre",
+    "checking": "Base publiée concordante : Connaissances",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -32,7 +32,7 @@
     "detail": ""
   },
   {
-    "checking": "Extraits : identifiants uniques",
+    "checking": "Base publiée concordante : Fiches transverses",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -40,7 +40,7 @@
     "detail": ""
   },
   {
-    "checking": "Extraits : concordance des identifiants registre",
+    "checking": "Relations : clés identiques au registre",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -48,7 +48,7 @@
     "detail": ""
   },
   {
-    "checking": "Connaissances : identifiants uniques",
+    "checking": "Ontologie : parents valides et acycliques",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -56,7 +56,7 @@
     "detail": ""
   },
   {
-    "checking": "Connaissances : concordance des identifiants registre",
+    "checking": "Titres des fiches historiques : divergences documentées",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -64,7 +64,7 @@
     "detail": ""
   },
   {
-    "checking": "Fiches : identifiants uniques",
+    "checking": "Fiches nouvelles : maîtres, statuts, concepts et verdicts concordants",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -72,7 +72,7 @@
     "detail": ""
   },
   {
-    "checking": "Fiches : concordance des identifiants registre",
+    "checking": "Périmètre validé : tous les nouveaux objets admissibles inclus",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -80,7 +80,7 @@
     "detail": ""
   },
   {
-    "checking": "Sources : statuts identiques au registre",
+    "checking": "JSON Schema 2.1",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -88,15 +88,7 @@
     "detail": ""
   },
   {
-    "checking": "Extraits : statuts, empreintes et longueurs identiques au registre",
-    "bloquant": true,
-    "verdict": "OK",
-    "nombre_echecs": 0,
-    "exemples": [],
-    "detail": "643 validations nouvelles : intégrité texte/empreinte contrôlée ; les autres empreintes sont reprises de v1.7.0."
-  },
-  {
-    "checking": "Extraits : localisateur présent, texte intégral hors JSON",
+    "checking": "concepts : IDs uniques",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -104,7 +96,7 @@
     "detail": ""
   },
   {
-    "checking": "Ontologie : parents existants, cycles absents",
+    "checking": "knowledge : IDs uniques",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -112,7 +104,7 @@
     "detail": ""
   },
   {
-    "checking": "Concepts référencés : identifiants admis",
+    "checking": "sources : IDs uniques",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -120,7 +112,7 @@
     "detail": ""
   },
   {
-    "checking": "Connaissances : statuts identiques au registre",
+    "checking": "extraits : IDs uniques",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -128,7 +120,7 @@
     "detail": ""
   },
   {
-    "checking": "Aucun ARBITRATION_REQUIRED compilé",
+    "checking": "fiches : IDs uniques",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -136,7 +128,7 @@
     "detail": ""
   },
   {
-    "checking": "Source retirée : aucune référence résiduelle",
+    "checking": "FT-VF-041 : aucun identifiant de référence absent",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -144,7 +136,7 @@
     "detail": ""
   },
   {
-    "checking": "Sources citées par les connaissances existantes",
+    "checking": "FT-VF-042 : aucun identifiant de référence absent",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -152,15 +144,7 @@
     "detail": ""
   },
   {
-    "checking": "Sources des preuves fiches : référence canonique ou référence éditoriale explicitement non validée",
-    "bloquant": true,
-    "verdict": "OK",
-    "nombre_echecs": 0,
-    "exemples": [],
-    "detail": "8 références éditoriales historiques hors registre, non probantes."
-  },
-  {
-    "checking": "Extraits cités : identifiants existants",
+    "checking": "FT-VF-043 : aucun identifiant de référence absent",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -168,7 +152,7 @@
     "detail": ""
   },
   {
-    "checking": "Relations : cibles, origines et sources existantes",
+    "checking": "FT-VF-044 : aucun identifiant de référence absent",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -176,7 +160,7 @@
     "detail": ""
   },
   {
-    "checking": "Relations : aucun doublon",
+    "checking": "FT-VF-045 : aucun identifiant de référence absent",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -184,7 +168,7 @@
     "detail": ""
   },
   {
-    "checking": "Relations : copie locale concordante",
+    "checking": "FT-VF-046 : aucun identifiant de référence absent",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -192,7 +176,7 @@
     "detail": ""
   },
   {
-    "checking": "Fiches : statuts validés concordants",
+    "checking": "FT-VF-047 : aucun identifiant de référence absent",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -200,7 +184,7 @@
     "detail": ""
   },
   {
-    "checking": "Vrai/faux : énoncé, verdict admis, date, justification, fiche liée existante",
+    "checking": "FT-VF-048 : aucun identifiant de référence absent",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -208,15 +192,343 @@
     "detail": ""
   },
   {
-    "checking": "Corps des fiches et contenu vrai/faux inchangés depuis v1.7.0",
+    "checking": "FT-VF-049 : aucun identifiant de référence absent",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
     "exemples": [],
-    "detail": "Contrôles de rendu et de contenu hérités de v1.7.0 ; aucun reformatage ni réécriture."
+    "detail": ""
   },
   {
-    "checking": "Signalement preuve porté dans chaque connaissance concernée",
+    "checking": "FT-VF-050 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-051 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-052 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-053 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-054 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-055 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-056 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-057 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-058 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-059 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-060 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-061 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-062 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-063 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-064 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-065 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-066 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-067 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-068 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-069 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-070 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-071 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-072 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-073 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-074 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-075 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-076 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-077 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-078 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-079 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-080 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-081 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-082 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-083 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-084 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-085 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-086 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-087 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-088 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-089 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "FT-VF-090 : aucun identifiant de référence absent",
+    "bloquant": true,
+    "verdict": "OK",
+    "nombre_echecs": 0,
+    "exemples": [],
+    "detail": ""
+  },
+  {
+    "checking": "Index : références existantes",
     "bloquant": true,
     "verdict": "OK",
     "nombre_echecs": 0,
@@ -240,7 +552,7 @@
       "NE-OBJ-001",
       "NE-FAQ-001"
     ],
-    "detail": "12 assertions des fiches KBcore existantes réintégrées sans promotion de statut."
+    "detail": "Héritage v1.8.0 (contenu historique conservé) : 12 assertions des fiches KBcore existantes réintégrées sans promotion de statut."
   },
   {
     "checking": "Relations : source déclarée",
@@ -259,7 +571,7 @@
       "CHARLY-METH-013 IMPLEMENTS CHARLY-METH-005",
       "CHARLY-METH-014 PART_OF NE-CAL-01"
     ],
-    "detail": "Relations sans source conservées comme non établies."
+    "detail": "Héritage v1.8.0 (contenu historique conservé) : Relations sans source conservées comme non établies."
   },
   {
     "checking": "Connaissances ACTIVE : preuve localisée",
@@ -278,7 +590,7 @@
       "CHARLY-METH-008",
       "CHARLY-METH-009"
     ],
-    "detail": "Preuve non prérequis, signalement conservé."
+    "detail": "Héritage v1.8.0 (contenu historique conservé) : Preuve non prérequis, signalement conservé."
   },
   {
     "checking": "Rattachement concepts : orphelins signalés",
@@ -297,7 +609,7 @@
       "SRC-FICHE-AINSI-VA-LA-FRANCE-2025",
       "SRC-FAQ-13-RETAILLEAU"
     ],
-    "detail": "Pas de rattachement inventé. Segments historiques non reconnus/ambigus conservés."
+    "detail": "Héritage v1.8.0 (contenu historique conservé) : Pas de rattachement inventé. Segments historiques non reconnus/ambigus conservés."
   },
   {
     "checking": "Fichiers des fiches : statut historique distinct du registre",
@@ -316,14 +628,6 @@
       "FT-DL-001",
       "FT-RET-001"
     ],
-    "detail": "Méta-données des maîtres non modifiées par la compilation."
-  },
-  {
-    "checking": "Validation du schéma JSON 2.1",
-    "bloquant": true,
-    "verdict": "OK",
-    "nombre_echecs": 0,
-    "exemples": [],
-    "detail": "Validation des contraintes présentes dans le schéma versionné."
+    "detail": "Héritage v1.8.0 (contenu historique conservé) : Méta-données des maîtres non modifiées par la compilation."
   }
 ]
