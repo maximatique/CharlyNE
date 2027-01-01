@@ -33,7 +33,12 @@ assert(data.fiches.length&&new Set(data.fiches.map(f=>f.id)).size===data.fiches.
 for(const f of data.fiches){
  assert.match(f.id,/^[\w-]+$/)
  assert.equal(typeof f.body,'string')
- assert(['vrai-faux','programme','coaching','faq','complement','chiffre'].includes(f.format),'Format consommateur inconnu: '+f.id)
+ assert(['vrai-faux','programme','coaching','faq','complement','chiffre','objection'].includes(f.format),'Format consommateur inconnu: '+f.id)
  if(f.format==='chiffre')assert.equal(f.type,'CHIFFRE')
+ if(f.format==='objection'){
+  assert.equal(f.type,'ARGUMENTAIRE','Type objection incorrect : '+f.id)
+  assert([f.title,f.objection,f.reponse_courte,f.body].every(v=>typeof v==='string'&&v.trim().length>0),'Objection incomplète : '+f.id)
+  assert(['knowledge','proofs','questions','related','limites'].every(k=>Array.isArray(f[k])),'Structure objection incorrecte : '+f.id)
+ }
 }
 console.log('PASS Atlas → David Pocket: '+m.release+' / '+data.fiches.length+' fiches; latest et versionnée identiques; empreinte, compteurs, formats')
